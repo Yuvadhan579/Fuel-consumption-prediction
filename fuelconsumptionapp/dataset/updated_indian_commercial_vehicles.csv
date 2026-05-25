@@ -1,0 +1,1001 @@
+Vehicle Name,Engine Type,Top Speed (km/h),Load Capacity (tonnes),Driving Behavior,Environmental Condition,Fuel Sensors,GPS Tracking System,Environmental Monitoring Device
+Eicher Pro 2110XP,CNG/Diesel,103,17.43,Heavy Logistics,All Weather,Not Installed,Disabled,Unavailable
+Mahindra Furio 7,CNG/Diesel,83,54.94,Last-Mile Delivery,Off-road and Dusty,Installed,Enabled,Available
+Volvo B9R,Diesel,73,13.66,Long-Distance Highway,All Seasons,Installed,Enabled,Unavailable
+Ashok Leyland Stile,Electric,120,11.12,Heavy Logistics,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Force Traveller Luxury,Electric,93,58.87,Last-Mile Delivery,Moderate Rural,Installed,Enabled,Unavailable
+BharatBenz 1217C,Electric,67,18.49,Rural and Semi-Urban,Moderate to Extreme,Installed,Disabled,Unavailable
+Mahindra Bolero Camper,CNG/Diesel,99,39.67,Passenger Transport,All Seasons,Not Installed,Disabled,Available
+Force Traveller 4020,Diesel,117,11.56,Heavy Construction,Rugged Terrain,Not Installed,Enabled,Available
+Mahindra Maxximo Plus,Electric,75,42.8,Heavy Construction,Varied Weather,Not Installed,Enabled,Unavailable
+Tata Intra V30,CNG/Diesel,93,10.05,Last-Mile Delivery,All Seasons,Not Installed,Disabled,Available
+Mahindra Maxximo Plus,Hybrid,86,7.85,Passenger Transport,Low Pollution Areas,Installed,Disabled,Available
+Force Trax Cruiser,Electric,61,30.13,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Unavailable
+Mahindra Furio 7,Hybrid,108,57.21,Urban Delivery,Varied Weather,Installed,Enabled,Available
+Tata Venture,Hybrid,67,53.33,Last-Mile Delivery,Moderate Rural,Installed,Enabled,Unavailable
+Tata LPT 1613,CNG/Diesel,111,23.33,Urban and Highway,All Weather,Installed,Enabled,Unavailable
+Piaggio Ape Xtra LDX,Diesel,60,57.12,Last-Mile Delivery,Rain and Heat,Not Installed,Enabled,Available
+Tata Signa 5525.S,CNG/Diesel,67,6.57,Heavy Logistics,Moderate Rural,Not Installed,Disabled,Available
+Volvo B9R,Hybrid,65,3.6,Heavy Logistics,All Weather,Not Installed,Enabled,Available
+Ashok Leyland Partner,Electric,62,26.35,Urban Delivery,Rain and Heat,Installed,Disabled,Unavailable
+Tata Ace Gold,Hybrid,95,48.39,Urban and Highway,Hot and Humid,Installed,Disabled,Unavailable
+Force Traveller 4020,Petrol,111,10.71,Urban and Highway,All Seasons,Not Installed,Enabled,Unavailable
+Mahindra Imperio,Hybrid,110,56.26,Urban and Highway,Hot and Humid,Installed,Enabled,Available
+BharatBenz 4023T,CNG/Diesel,70,13.81,Urban and Highway,All Seasons,Installed,Enabled,Unavailable
+Mahindra Bolero Camper,Diesel,61,23.56,Passenger Transport,Rain and Heat,Not Installed,Enabled,Available
+Ashok Leyland Partner,Diesel,101,4.34,Long-Distance Highway,Moderate Rural,Installed,Enabled,Unavailable
+Eicher Pro 2049,Petrol,72,24.36,Urban and Highway,Low Pollution Areas,Not Installed,Enabled,Unavailable
+BharatBenz 2823C,Petrol,106,1.31,Heavy Construction,Rain and Heat,Installed,Enabled,Available
+JBM CityLife Electric,Electric,62,26.99,Heavy Logistics,All Seasons,Installed,Enabled,Available
+Tata Venture,CNG/Diesel,91,51.78,Passenger Transport,Moderate Rural,Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Petrol,67,32.09,Passenger Transport,Hot and Humid,Not Installed,Disabled,Unavailable
+Mahindra Bolero Camper,CNG/Diesel,86,33.86,Rural and Semi-Urban,Low Pollution Areas,Installed,Enabled,Unavailable
+Eicher Pro 2049,Electric,104,32.24,Urban Delivery,Rain and Heat,Not Installed,Enabled,Unavailable
+Maruti Eeco,Diesel,84,47.99,Heavy Construction,All Seasons,Installed,Disabled,Available
+Mahindra Imperio,Hybrid,111,5.74,Long-Distance Highway,Low Pollution Areas,Installed,Enabled,Available
+Mahindra Jeeto,Electric,91,13.97,Urban and Highway,Off-road and Dusty,Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,CNG/Diesel,116,35.63,City Traffic,All Seasons,Not Installed,Enabled,Available
+Mahindra Imperio,Electric,80,7.57,Heavy Construction,Rain and Heat,Not Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,Hybrid,65,5.79,Urban Delivery,Varied Weather,Not Installed,Disabled,Available
+BharatBenz 4023T,CNG/Diesel,83,31.08,Heavy Logistics,Rugged Terrain,Installed,Disabled,Unavailable
+Tata Starbus,CNG/Diesel,109,15.59,Heavy Logistics,All Weather,Installed,Disabled,Unavailable
+Eicher Pro 2049,Electric,96,14.88,City Traffic,Off-road and Dusty,Installed,Disabled,Available
+Eicher Pro 2110XP,Electric,96,40.61,Passenger Transport,Rain and Heat,Installed,Enabled,Available
+Ashok Leyland Dost,Diesel,84,20.42,Passenger Transport,Rugged Terrain,Not Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Diesel,86,33.43,Urban and Highway,Hot and Humid,Not Installed,Disabled,Unavailable
+Tata LPT 1613,Diesel,73,3.61,Urban and Highway,All Seasons,Installed,Enabled,Unavailable
+Piaggio Ape Xtra LDX,Diesel,76,22.52,Heavy Logistics,All Weather,Installed,Disabled,Unavailable
+Eicher Pro 3019,CNG/Diesel,110,58.71,Last-Mile Delivery,Rugged Terrain,Not Installed,Disabled,Available
+Tata Venture,CNG/Diesel,117,48.19,Last-Mile Delivery,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Eicher Pro 3019,Diesel,70,36.22,Urban Delivery,Moderate Rural,Not Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Electric,93,40.96,Urban and Highway,All Weather,Installed,Disabled,Unavailable
+Piaggio Ape Xtra LDX,Diesel,104,36.9,Long-Distance Highway,Off-road and Dusty,Installed,Enabled,Available
+Tata Prima LX 3125.K,Electric,114,4.4,Urban and Highway,All Weather,Installed,Enabled,Unavailable
+Isuzu D-Max,Petrol,100,22.71,Heavy Logistics,Varied Weather,Installed,Enabled,Unavailable
+Tata Ultra T.16,Petrol,65,24.89,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Disabled,Available
+Ashok Leyland U-Truck,CNG/Diesel,96,54.99,Urban Delivery,Rain and Heat,Installed,Enabled,Available
+Isuzu D-Max,Diesel,62,34.35,Long-Distance Highway,Moderate Rural,Installed,Enabled,Unavailable
+Mahindra Jeeto,CNG/Diesel,81,5.47,Rural and Semi-Urban,Low Pollution Areas,Installed,Enabled,Unavailable
+Mahindra Supro,Electric,108,47.29,City Traffic,Moderate Rural,Installed,Disabled,Available
+SML Isuzu Prestige Bus,Diesel,106,22.07,City Traffic,Moderate to Extreme,Installed,Disabled,Unavailable
+Tata Prima LX 3125.K,Diesel,107,34.94,Heavy Logistics,Varied Weather,Installed,Enabled,Unavailable
+Piaggio Ape Xtra LDX,CNG/Diesel,61,32.06,Passenger Transport,Rain and Heat,Installed,Enabled,Unavailable
+BharatBenz 1217C,Petrol,95,6.34,Passenger Transport,Low Pollution Areas,Installed,Enabled,Available
+Scania Metrolink,Diesel,84,7.74,Rural and Semi-Urban,All Weather,Not Installed,Disabled,Unavailable
+BharatBenz 2823C,Hybrid,101,14.67,Heavy Construction,All Weather,Not Installed,Disabled,Available
+Force Traveller Luxury,CNG/Diesel,104,59.72,Long-Distance Highway,All Seasons,Installed,Enabled,Unavailable
+Mahindra Jeeto,Diesel,107,8.2,Heavy Logistics,Low Pollution Areas,Not Installed,Enabled,Available
+Tata LPT 1613,Hybrid,89,16.43,Urban Delivery,Low Pollution Areas,Installed,Enabled,Available
+Volvo B9R,CNG/Diesel,67,0.91,City Traffic,Hot and Humid,Not Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Petrol,113,4.06,Heavy Construction,All Weather,Not Installed,Disabled,Unavailable
+Force Trax Cruiser,Diesel,107,54.86,Rural and Semi-Urban,Rain and Heat,Not Installed,Enabled,Available
+SML Isuzu Prestige Bus,Hybrid,101,17.79,Urban Delivery,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Mahindra Furio 7,Petrol,111,40.1,Last-Mile Delivery,Moderate Rural,Not Installed,Disabled,Unavailable
+Piaggio Ape Xtra LDX,CNG/Diesel,103,24.01,Rural and Semi-Urban,Rugged Terrain,Not Installed,Disabled,Available
+Volvo B9R,Hybrid,82,10.23,Heavy Construction,Moderate to Extreme,Not Installed,Enabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,113,50.17,Last-Mile Delivery,Low Pollution Areas,Not Installed,Enabled,Unavailable
+JBM CityLife Electric,Electric,102,50.84,Last-Mile Delivery,Moderate Rural,Not Installed,Disabled,Available
+Force Trax Cruiser,CNG/Diesel,79,35.02,Urban Delivery,Rain and Heat,Not Installed,Enabled,Unavailable
+Ashok Leyland Dost,Hybrid,119,3.9,City Traffic,All Seasons,Installed,Disabled,Unavailable
+Maruti Eeco,Electric,69,55.67,Long-Distance Highway,All Weather,Not Installed,Disabled,Available
+Mahindra Imperio,Petrol,93,36.54,Urban Delivery,Rugged Terrain,Not Installed,Disabled,Available
+Ashok Leyland Partner,Diesel,114,55.8,City Traffic,Moderate to Extreme,Not Installed,Enabled,Available
+Mahindra Blazo X 28,CNG/Diesel,103,1.71,Last-Mile Delivery,Hot and Humid,Not Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Diesel,67,28.21,City Traffic,Rain and Heat,Not Installed,Enabled,Available
+Tata LPT 1613,Diesel,93,44.85,Last-Mile Delivery,Moderate Rural,Installed,Disabled,Unavailable
+Mahindra Imperio,Hybrid,72,34.35,Passenger Transport,Varied Weather,Installed,Disabled,Available
+Mahindra Maxximo Plus,Electric,103,1.06,Long-Distance Highway,All Seasons,Installed,Enabled,Available
+Force Trax Cruiser,Petrol,86,42.08,Heavy Construction,All Seasons,Installed,Enabled,Available
+Mahindra Blazo X 28,Electric,106,15.53,Rural and Semi-Urban,Off-road and Dusty,Not Installed,Enabled,Unavailable
+BharatBenz 1217C,Hybrid,78,15.56,Long-Distance Highway,Moderate to Extreme,Installed,Enabled,Unavailable
+Eicher Pro 2110XP,Electric,83,22.49,Passenger Transport,Off-road and Dusty,Not Installed,Disabled,Available
+Mahindra Maxximo Plus,Hybrid,72,22.18,Heavy Construction,Rugged Terrain,Installed,Disabled,Unavailable
+BharatBenz 2823C,Petrol,87,42.84,Passenger Transport,Varied Weather,Not Installed,Enabled,Available
+Mahindra Imperio,Electric,117,59.18,Heavy Logistics,Moderate Rural,Installed,Enabled,Available
+Eicher Pro 2049,Electric,80,39.0,Urban and Highway,Rain and Heat,Not Installed,Enabled,Available
+Mahindra Blazo X 28,Hybrid,68,8.3,Heavy Logistics,Low Pollution Areas,Installed,Disabled,Available
+Mahindra Bolero Pik-Up,Electric,111,58.69,Heavy Logistics,Moderate Rural,Installed,Disabled,Available
+Tata Ultra T.16,Electric,66,45.97,Heavy Logistics,Hot and Humid,Not Installed,Enabled,Available
+Force Trax Cruiser,Diesel,64,7.41,Urban Delivery,All Seasons,Not Installed,Disabled,Unavailable
+Ashok Leyland Partner,Diesel,118,34.59,Urban and Highway,Hot and Humid,Installed,Enabled,Unavailable
+Tata Ultra T.16,CNG/Diesel,100,10.19,City Traffic,All Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Stile,Electric,97,19.29,Rural and Semi-Urban,Off-road and Dusty,Installed,Enabled,Available
+Tata Ultra T.16,CNG/Diesel,94,28.69,Long-Distance Highway,Low Pollution Areas,Not Installed,Disabled,Available
+Mahindra Furio 7,Petrol,112,47.09,Rural and Semi-Urban,All Seasons,Installed,Disabled,Available
+SML Isuzu Prestige Bus,Petrol,100,56.0,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Available
+Eicher Pro 6028,Petrol,70,15.17,Rural and Semi-Urban,Varied Weather,Installed,Disabled,Unavailable
+Eicher Pro 6028,Petrol,73,31.76,Urban Delivery,Rugged Terrain,Not Installed,Enabled,Available
+Tata LPT 1613,Diesel,63,2.98,Long-Distance Highway,Low Pollution Areas,Installed,Disabled,Available
+Mahindra Maxximo Plus,Diesel,67,40.67,Last-Mile Delivery,Moderate to Extreme,Installed,Enabled,Available
+JBM CityLife Electric,Electric,71,6.69,Rural and Semi-Urban,Off-road and Dusty,Installed,Enabled,Unavailable
+Tata Signa 5525.S,Diesel,88,44.11,Passenger Transport,Moderate Rural,Not Installed,Enabled,Unavailable
+Mahindra Supro,CNG/Diesel,78,32.55,Passenger Transport,Off-road and Dusty,Installed,Enabled,Unavailable
+Mahindra Bolero Pik-Up,Hybrid,77,21.85,Heavy Construction,Varied Weather,Not Installed,Enabled,Unavailable
+Tata Magic Iris,Hybrid,85,11.24,Long-Distance Highway,Rugged Terrain,Installed,Enabled,Unavailable
+Tata Starbus,Hybrid,73,51.35,Urban Delivery,Varied Weather,Not Installed,Enabled,Unavailable
+BharatBenz 1217C,Hybrid,84,54.17,Heavy Construction,Off-road and Dusty,Installed,Enabled,Available
+Eicher Pro 2049,Electric,103,41.99,Heavy Logistics,Varied Weather,Not Installed,Disabled,Available
+Volvo B9R,Hybrid,109,41.09,Passenger Transport,All Seasons,Installed,Enabled,Available
+Tata LPT 1613,Petrol,95,41.0,Last-Mile Delivery,Varied Weather,Not Installed,Enabled,Unavailable
+Isuzu D-Max,Electric,119,13.14,Passenger Transport,Off-road and Dusty,Installed,Disabled,Unavailable
+JBM CityLife Electric,Petrol,72,45.66,Heavy Logistics,Varied Weather,Not Installed,Disabled,Unavailable
+Piaggio Ape Xtra LDX,Electric,82,23.5,Rural and Semi-Urban,Moderate Rural,Not Installed,Disabled,Unavailable
+Eicher Pro 6028,Diesel,98,54.53,Long-Distance Highway,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Mahindra Imperio,Hybrid,68,55.25,Rural and Semi-Urban,Rugged Terrain,Installed,Enabled,Unavailable
+Tata Signa 5525.S,CNG/Diesel,111,40.85,Urban Delivery,Moderate to Extreme,Installed,Enabled,Unavailable
+Mahindra Bolero Pik-Up,Hybrid,110,29.02,Heavy Logistics,Low Pollution Areas,Not Installed,Enabled,Available
+Eicher Pro 3019,CNG/Diesel,77,54.9,Urban and Highway,Rugged Terrain,Not Installed,Enabled,Unavailable
+Eicher Pro 2110XP,Petrol,89,27.69,City Traffic,Hot and Humid,Installed,Enabled,Unavailable
+BharatBenz 4023T,Petrol,86,5.23,Heavy Construction,Rugged Terrain,Not Installed,Disabled,Unavailable
+Force Trax Cruiser,Electric,89,7.21,Urban Delivery,Low Pollution Areas,Not Installed,Enabled,Available
+Ashok Leyland Stile,Petrol,63,44.39,Rural and Semi-Urban,Moderate to Extreme,Installed,Disabled,Unavailable
+Maruti Eeco,Diesel,106,55.92,Urban and Highway,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Force Traveller Luxury,Diesel,98,22.58,Urban and Highway,Varied Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Ecomet 1215,Electric,100,46.0,Urban Delivery,Rugged Terrain,Installed,Enabled,Available
+Ashok Leyland Ecomet 1215,CNG/Diesel,98,10.32,Urban Delivery,Hot and Humid,Not Installed,Enabled,Available
+Scania Metrolink,Hybrid,90,37.35,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Enabled,Available
+Mahindra Maxximo Plus,Petrol,106,50.0,Urban and Highway,Varied Weather,Not Installed,Enabled,Unavailable
+Scania Metrolink,Diesel,82,4.32,Passenger Transport,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,Electric,97,16.58,Long-Distance Highway,Off-road and Dusty,Installed,Enabled,Unavailable
+JBM CityLife Electric,Petrol,65,29.98,Passenger Transport,Low Pollution Areas,Installed,Disabled,Available
+BharatBenz 1217C,Hybrid,98,27.77,Urban and Highway,Off-road and Dusty,Not Installed,Enabled,Unavailable
+Mahindra Imperio,CNG/Diesel,89,25.04,Urban Delivery,Off-road and Dusty,Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,Hybrid,103,8.64,Urban Delivery,Rain and Heat,Installed,Disabled,Unavailable
+Tata Magic Iris,Hybrid,82,32.27,Last-Mile Delivery,All Weather,Not Installed,Enabled,Unavailable
+Volvo B9R,Electric,96,33.45,Passenger Transport,Hot and Humid,Not Installed,Enabled,Available
+Tata Ace Gold,Diesel,114,50.5,Last-Mile Delivery,Low Pollution Areas,Installed,Disabled,Unavailable
+Eicher Pro 3019,Hybrid,97,47.4,Heavy Logistics,Off-road and Dusty,Not Installed,Enabled,Available
+Mahindra Bolero Pik-Up,CNG/Diesel,67,10.79,Urban Delivery,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Mahindra Jeeto,Hybrid,97,31.52,Last-Mile Delivery,Rain and Heat,Installed,Disabled,Available
+BharatBenz Staff Bus,CNG/Diesel,62,10.92,City Traffic,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Ashok Leyland Partner,Diesel,120,13.38,Last-Mile Delivery,Rain and Heat,Not Installed,Enabled,Unavailable
+Tata Ace Gold,Diesel,90,46.17,Heavy Construction,Varied Weather,Not Installed,Enabled,Unavailable
+Mahindra Imperio,Petrol,64,56.91,Urban Delivery,Moderate Rural,Installed,Enabled,Unavailable
+Ashok Leyland U-Truck,Petrol,80,25.31,Rural and Semi-Urban,All Weather,Installed,Disabled,Available
+Mahindra Maxximo Plus,Diesel,117,41.7,Urban and Highway,Rugged Terrain,Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,CNG/Diesel,82,49.13,City Traffic,Varied Weather,Installed,Enabled,Unavailable
+BharatBenz 4023T,Diesel,84,58.17,Rural and Semi-Urban,All Seasons,Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,Electric,116,52.12,Urban and Highway,Low Pollution Areas,Installed,Disabled,Unavailable
+Force Traveller Luxury,Electric,65,41.77,Urban and Highway,Off-road and Dusty,Installed,Enabled,Available
+Tata Magic Iris,Hybrid,91,28.3,Rural and Semi-Urban,Moderate to Extreme,Installed,Enabled,Available
+Eicher Pro 2049,Hybrid,100,49.81,Heavy Construction,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Hybrid,74,21.43,Long-Distance Highway,Low Pollution Areas,Not Installed,Disabled,Unavailable
+BharatBenz 1217C,Hybrid,89,39.26,Heavy Construction,Moderate to Extreme,Not Installed,Disabled,Available
+Maruti Eeco,Petrol,70,39.85,Long-Distance Highway,Hot and Humid,Installed,Disabled,Available
+Mahindra Imperio,CNG/Diesel,62,46.86,Urban and Highway,All Seasons,Installed,Enabled,Unavailable
+Tata LPT 1613,Hybrid,93,27.68,Passenger Transport,Moderate Rural,Not Installed,Disabled,Available
+BharatBenz 5528TT,Hybrid,85,5.48,Last-Mile Delivery,Rugged Terrain,Not Installed,Enabled,Available
+Scania Metrolink,Electric,116,41.63,Urban and Highway,All Seasons,Installed,Disabled,Available
+Tata 407,Electric,89,5.27,Urban Delivery,Rugged Terrain,Installed,Enabled,Unavailable
+Isuzu D-Max,Electric,65,2.84,Heavy Construction,Hot and Humid,Installed,Disabled,Available
+Mahindra Imperio,Diesel,82,1.64,Long-Distance Highway,All Weather,Not Installed,Enabled,Available
+Piaggio Ape Xtra LDX,Electric,97,59.67,Heavy Construction,Rain and Heat,Installed,Enabled,Available
+Tata Venture,Petrol,110,53.47,Urban Delivery,Moderate to Extreme,Installed,Enabled,Available
+Tata Ace Gold,Electric,99,9.14,City Traffic,Rain and Heat,Not Installed,Disabled,Unavailable
+BharatBenz 1217C,Diesel,64,30.21,Rural and Semi-Urban,Varied Weather,Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,Electric,76,2.99,Last-Mile Delivery,Moderate to Extreme,Installed,Disabled,Unavailable
+Volvo B9R,Petrol,92,39.21,City Traffic,Varied Weather,Not Installed,Enabled,Unavailable
+BharatBenz 2823C,Electric,112,52.88,City Traffic,All Weather,Installed,Disabled,Available
+BharatBenz 1217C,Electric,86,54.33,Rural and Semi-Urban,Moderate Rural,Installed,Disabled,Available
+BharatBenz 2823C,Petrol,99,5.4,Heavy Logistics,Off-road and Dusty,Installed,Enabled,Available
+Ashok Leyland Partner,Diesel,120,17.55,Passenger Transport,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Ashok Leyland Partner,Hybrid,85,54.1,Urban and Highway,Moderate Rural,Not Installed,Disabled,Unavailable
+Mahindra Supro,Diesel,102,31.1,City Traffic,Off-road and Dusty,Not Installed,Disabled,Available
+Isuzu D-Max,CNG/Diesel,69,22.11,Urban and Highway,Rain and Heat,Not Installed,Enabled,Unavailable
+Mahindra Imperio,Diesel,117,31.76,Passenger Transport,All Seasons,Not Installed,Enabled,Available
+JBM CityLife Electric,Diesel,64,47.5,Heavy Logistics,Rugged Terrain,Not Installed,Enabled,Available
+Tata Ace Gold,Diesel,119,1.39,Heavy Construction,Rugged Terrain,Not Installed,Disabled,Available
+Mahindra Supro,Hybrid,119,27.85,City Traffic,Rain and Heat,Installed,Disabled,Available
+Tata Magic Iris,CNG/Diesel,81,29.61,Urban and Highway,Low Pollution Areas,Installed,Disabled,Unavailable
+BharatBenz 2823C,Electric,68,35.7,Urban Delivery,Low Pollution Areas,Installed,Disabled,Available
+Mahindra Maxximo Plus,Electric,95,6.91,Urban and Highway,Hot and Humid,Not Installed,Enabled,Unavailable
+Volvo B9R,Petrol,107,17.11,Heavy Construction,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Tata 407,Diesel,70,39.83,Long-Distance Highway,Varied Weather,Not Installed,Enabled,Available
+Ashok Leyland U-Truck,Hybrid,117,57.74,City Traffic,Moderate Rural,Installed,Enabled,Unavailable
+Mahindra Supro,CNG/Diesel,113,28.59,City Traffic,Rain and Heat,Not Installed,Enabled,Unavailable
+Mahindra Bolero Camper,Petrol,90,25.29,Long-Distance Highway,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Force Traveller 4020,Diesel,84,29.77,Passenger Transport,Varied Weather,Not Installed,Enabled,Available
+Eicher Pro 2049,Diesel,72,10.97,Passenger Transport,All Weather,Not Installed,Disabled,Available
+Eicher Pro 2110XP,Hybrid,64,12.64,Long-Distance Highway,Hot and Humid,Installed,Disabled,Available
+Eicher Skyline Pro 3009,Electric,70,32.65,Heavy Logistics,Off-road and Dusty,Installed,Enabled,Unavailable
+Ashok Leyland Dost,Hybrid,82,7.63,Last-Mile Delivery,Varied Weather,Not Installed,Enabled,Available
+Ashok Leyland U-Truck,CNG/Diesel,74,10.34,Rural and Semi-Urban,Moderate Rural,Installed,Enabled,Unavailable
+Mahindra Jeeto,CNG/Diesel,96,52.24,Long-Distance Highway,Rugged Terrain,Installed,Disabled,Unavailable
+Ashok Leyland Ecomet 1215,Hybrid,89,40.09,Urban Delivery,Low Pollution Areas,Installed,Disabled,Available
+Tata Ultra T.16,Hybrid,62,13.77,Urban and Highway,Moderate Rural,Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Hybrid,83,4.05,Urban and Highway,Moderate to Extreme,Not Installed,Enabled,Available
+Isuzu D-Max,Hybrid,63,25.96,Heavy Construction,Hot and Humid,Installed,Disabled,Unavailable
+Maruti Eeco,Electric,104,49.85,Last-Mile Delivery,All Seasons,Installed,Enabled,Unavailable
+Ashok Leyland Ecomet 1215,Petrol,61,21.76,Heavy Construction,Off-road and Dusty,Not Installed,Enabled,Unavailable
+Piaggio Ape Xtra LDX,Hybrid,100,40.24,Heavy Construction,All Weather,Installed,Enabled,Unavailable
+Eicher Pro 6028,Electric,82,31.28,Rural and Semi-Urban,Varied Weather,Installed,Enabled,Unavailable
+Ashok Leyland Partner,Hybrid,113,37.29,Heavy Construction,Moderate Rural,Not Installed,Enabled,Available
+Ashok Leyland Partner,Diesel,102,29.06,Heavy Logistics,Rain and Heat,Installed,Enabled,Available
+Ashok Leyland Stile,Petrol,67,42.38,Last-Mile Delivery,Hot and Humid,Not Installed,Enabled,Unavailable
+Eicher Pro 6028,CNG/Diesel,84,40.98,City Traffic,Varied Weather,Not Installed,Enabled,Unavailable
+Mahindra Bolero Camper,Diesel,102,27.71,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Disabled,Available
+Ashok Leyland Stile,CNG/Diesel,95,7.64,Last-Mile Delivery,Rugged Terrain,Not Installed,Disabled,Available
+Mahindra Furio 7,Hybrid,73,59.71,Rural and Semi-Urban,Moderate Rural,Not Installed,Disabled,Unavailable
+Tata Signa 5525.S,CNG/Diesel,83,21.17,Urban Delivery,Rain and Heat,Installed,Enabled,Available
+Maruti Eeco,Electric,111,47.97,Long-Distance Highway,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Eicher Pro 3019,Diesel,96,51.05,Heavy Logistics,Off-road and Dusty,Not Installed,Enabled,Unavailable
+Eicher Pro 2110XP,CNG/Diesel,111,15.16,Last-Mile Delivery,Off-road and Dusty,Not Installed,Disabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,99,29.1,Long-Distance Highway,Off-road and Dusty,Not Installed,Disabled,Available
+Mahindra Bolero Pik-Up,Hybrid,100,22.26,Urban Delivery,All Weather,Installed,Disabled,Available
+Tata Intra V30,Petrol,79,53.18,Long-Distance Highway,Hot and Humid,Not Installed,Enabled,Available
+Tata 407,Diesel,115,10.29,Heavy Construction,Low Pollution Areas,Installed,Disabled,Available
+Tata Signa 5525.S,Hybrid,98,33.78,Rural and Semi-Urban,Low Pollution Areas,Installed,Disabled,Unavailable
+BharatBenz 4023T,Diesel,70,49.59,Heavy Logistics,Low Pollution Areas,Installed,Enabled,Available
+Tata Intra V30,Electric,65,18.17,Long-Distance Highway,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Tata Ultra T.16,Electric,80,4.23,Urban Delivery,Low Pollution Areas,Installed,Enabled,Unavailable
+Eicher Pro 6028,Electric,67,18.4,Heavy Logistics,Low Pollution Areas,Installed,Enabled,Available
+Tata Starbus,Petrol,72,8.77,Passenger Transport,Hot and Humid,Not Installed,Enabled,Unavailable
+BharatBenz 2823C,Electric,77,40.37,Long-Distance Highway,All Weather,Not Installed,Enabled,Available
+SML Isuzu Prestige Bus,Petrol,84,10.39,Rural and Semi-Urban,Moderate Rural,Not Installed,Enabled,Available
+Tata Starbus,Electric,111,55.97,Rural and Semi-Urban,Rugged Terrain,Not Installed,Enabled,Available
+BharatBenz 4023T,Electric,71,30.36,Urban and Highway,Off-road and Dusty,Installed,Disabled,Available
+Mahindra Jeeto,Petrol,92,10.91,Passenger Transport,Off-road and Dusty,Installed,Disabled,Unavailable
+Eicher Pro 6028,CNG/Diesel,106,0.61,City Traffic,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Scania Metrolink,CNG/Diesel,77,31.73,Long-Distance Highway,Moderate to Extreme,Not Installed,Disabled,Available
+Mahindra Bolero Pik-Up,Electric,65,58.6,Passenger Transport,Hot and Humid,Installed,Enabled,Available
+Mahindra Blazo X 28,Petrol,104,14.97,Heavy Logistics,All Seasons,Not Installed,Disabled,Available
+Mahindra Jeeto,Petrol,111,31.81,Passenger Transport,Rain and Heat,Installed,Enabled,Available
+BharatBenz Staff Bus,CNG/Diesel,96,39.45,Heavy Logistics,Rain and Heat,Not Installed,Disabled,Available
+Force Traveller 4020,Diesel,65,26.72,Last-Mile Delivery,Varied Weather,Installed,Enabled,Available
+Mahindra Blazo X 28,Petrol,92,34.43,Urban Delivery,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Tata 407,Petrol,113,50.28,Rural and Semi-Urban,Hot and Humid,Not Installed,Enabled,Unavailable
+Tata LPT 1613,Diesel,64,15.34,Urban Delivery,Varied Weather,Not Installed,Disabled,Available
+Volvo B9R,CNG/Diesel,118,59.04,Heavy Construction,Hot and Humid,Installed,Enabled,Unavailable
+Force Trax Cruiser,Diesel,99,9.07,Rural and Semi-Urban,All Seasons,Installed,Enabled,Unavailable
+Tata Intra V30,Petrol,100,14.22,Rural and Semi-Urban,Moderate to Extreme,Installed,Enabled,Unavailable
+Eicher Pro 6028,Electric,104,58.72,Heavy Logistics,All Weather,Installed,Disabled,Unavailable
+BharatBenz Staff Bus,Hybrid,80,5.63,Urban Delivery,Rugged Terrain,Installed,Disabled,Available
+Tata Signa 5525.S,Petrol,118,49.06,Heavy Construction,Moderate Rural,Installed,Enabled,Unavailable
+Ashok Leyland Stile,Electric,70,24.46,Urban and Highway,Varied Weather,Installed,Disabled,Available
+Mahindra Furio 7,Diesel,107,45.84,Passenger Transport,Varied Weather,Installed,Disabled,Unavailable
+Mahindra Bolero Pik-Up,Electric,103,31.19,Rural and Semi-Urban,All Seasons,Not Installed,Disabled,Unavailable
+Tata Signa 5525.S,Hybrid,66,33.81,Long-Distance Highway,All Seasons,Not Installed,Disabled,Unavailable
+Volvo B9R,Petrol,91,56.06,City Traffic,Varied Weather,Installed,Disabled,Available
+Tata 407,Hybrid,92,22.91,City Traffic,Hot and Humid,Installed,Disabled,Unavailable
+Mahindra Bolero Pik-Up,CNG/Diesel,65,37.41,Last-Mile Delivery,All Seasons,Not Installed,Enabled,Unavailable
+BharatBenz Staff Bus,Electric,63,2.17,Heavy Construction,Low Pollution Areas,Installed,Enabled,Available
+Ashok Leyland Stile,CNG/Diesel,114,26.43,City Traffic,Rugged Terrain,Not Installed,Enabled,Unavailable
+Volvo B9R,CNG/Diesel,115,8.16,Rural and Semi-Urban,Rugged Terrain,Not Installed,Enabled,Unavailable
+Eicher Pro 3019,Hybrid,84,17.89,Heavy Construction,Varied Weather,Installed,Disabled,Available
+Mahindra Maxximo Plus,Electric,113,14.71,Long-Distance Highway,All Weather,Installed,Disabled,Available
+Mahindra Furio 7,CNG/Diesel,103,55.38,Heavy Logistics,Rugged Terrain,Not Installed,Enabled,Available
+Force Traveller 4020,Hybrid,99,24.35,Long-Distance Highway,Hot and Humid,Installed,Enabled,Unavailable
+Force Traveller Luxury,Electric,120,54.53,Last-Mile Delivery,Low Pollution Areas,Installed,Disabled,Available
+Tata Intra V30,Petrol,102,8.5,Last-Mile Delivery,Low Pollution Areas,Installed,Enabled,Available
+Eicher Pro 3019,Petrol,109,17.4,City Traffic,Low Pollution Areas,Installed,Enabled,Available
+Piaggio Ape Xtra LDX,Electric,98,4.38,Urban Delivery,Moderate to Extreme,Installed,Disabled,Available
+BharatBenz 2823C,CNG/Diesel,63,56.27,Heavy Construction,Varied Weather,Installed,Enabled,Unavailable
+Tata Prima LX 3125.K,Diesel,86,12.68,City Traffic,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Tata Intra V30,Electric,68,20.54,City Traffic,Moderate Rural,Installed,Enabled,Unavailable
+BharatBenz 5528TT,Diesel,90,52.16,Rural and Semi-Urban,Moderate Rural,Installed,Disabled,Unavailable
+Ashok Leyland U-Truck,Diesel,95,28.09,City Traffic,All Seasons,Installed,Enabled,Unavailable
+Eicher Pro 2110XP,CNG/Diesel,110,4.83,Passenger Transport,Low Pollution Areas,Not Installed,Enabled,Unavailable
+JBM CityLife Electric,Electric,86,41.88,Long-Distance Highway,All Weather,Not Installed,Disabled,Available
+Tata Magic Iris,Diesel,103,43.91,Long-Distance Highway,All Seasons,Not Installed,Enabled,Unavailable
+Ashok Leyland Dost,Hybrid,119,37.78,Heavy Construction,Hot and Humid,Installed,Enabled,Unavailable
+Tata Ace Gold,Petrol,120,36.73,Urban Delivery,Off-road and Dusty,Not Installed,Disabled,Unavailable
+BharatBenz 1217C,Electric,93,26.53,Rural and Semi-Urban,Moderate to Extreme,Installed,Disabled,Available
+Force Traveller Luxury,Diesel,110,7.58,Urban and Highway,All Seasons,Not Installed,Disabled,Unavailable
+Tata Magic Iris,CNG/Diesel,104,35.96,City Traffic,All Weather,Installed,Disabled,Unavailable
+Mahindra Supro,Petrol,94,51.21,Last-Mile Delivery,All Weather,Not Installed,Disabled,Unavailable
+Mahindra Imperio,Diesel,75,56.37,Last-Mile Delivery,Moderate to Extreme,Installed,Enabled,Available
+BharatBenz 2823C,Hybrid,73,13.68,Urban Delivery,Hot and Humid,Not Installed,Enabled,Unavailable
+Eicher Pro 2110XP,Hybrid,107,49.17,Heavy Logistics,Low Pollution Areas,Installed,Enabled,Unavailable
+Ashok Leyland U-Truck,Hybrid,65,42.76,Long-Distance Highway,Moderate to Extreme,Installed,Disabled,Available
+Mahindra Jeeto,Diesel,64,9.59,Heavy Construction,All Seasons,Not Installed,Enabled,Unavailable
+JBM CityLife Electric,Petrol,74,59.98,Passenger Transport,Rain and Heat,Not Installed,Enabled,Available
+Force Traveller 4020,Petrol,109,40.02,Last-Mile Delivery,Rain and Heat,Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,Electric,90,17.34,Long-Distance Highway,All Seasons,Installed,Enabled,Available
+Eicher Pro 6028,CNG/Diesel,99,20.53,Last-Mile Delivery,Moderate to Extreme,Installed,Disabled,Available
+Mahindra Blazo X 28,CNG/Diesel,78,16.0,Rural and Semi-Urban,Moderate to Extreme,Installed,Enabled,Available
+Mahindra Bolero Camper,Diesel,79,26.91,City Traffic,Rain and Heat,Not Installed,Disabled,Available
+BharatBenz 5528TT,Electric,71,54.42,Rural and Semi-Urban,Rain and Heat,Not Installed,Enabled,Available
+Eicher Skyline Pro 3009,Electric,119,2.46,Long-Distance Highway,All Weather,Not Installed,Disabled,Available
+Mercedes-Benz Super High Deck,Petrol,111,38.93,Heavy Construction,Moderate Rural,Not Installed,Enabled,Available
+Eicher Pro 3019,Diesel,98,37.31,Long-Distance Highway,Rugged Terrain,Installed,Enabled,Available
+BharatBenz 5528TT,Hybrid,90,44.64,Rural and Semi-Urban,Moderate Rural,Not Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,Hybrid,89,46.05,Rural and Semi-Urban,Moderate Rural,Installed,Enabled,Unavailable
+Eicher Pro 3019,Petrol,98,50.11,City Traffic,All Weather,Not Installed,Disabled,Available
+Mahindra Blazo X 28,Hybrid,106,26.91,Urban Delivery,All Weather,Not Installed,Enabled,Available
+Mahindra Jeeto,Electric,76,52.68,Long-Distance Highway,All Seasons,Not Installed,Disabled,Available
+Force Traveller Luxury,CNG/Diesel,102,23.21,Last-Mile Delivery,Moderate Rural,Not Installed,Enabled,Unavailable
+Tata Ace Gold,CNG/Diesel,101,36.5,Last-Mile Delivery,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Tata Signa 5525.S,Petrol,95,57.17,Last-Mile Delivery,Hot and Humid,Not Installed,Disabled,Unavailable
+Ashok Leyland U-Truck,Petrol,68,11.5,Heavy Construction,Moderate Rural,Installed,Enabled,Available
+Ashok Leyland Dost,CNG/Diesel,99,52.57,Passenger Transport,Low Pollution Areas,Installed,Disabled,Available
+Mahindra Bolero Pik-Up,Diesel,70,46.87,Long-Distance Highway,Moderate Rural,Installed,Enabled,Available
+Ashok Leyland Ecomet 1215,Hybrid,91,13.12,Last-Mile Delivery,Moderate Rural,Not Installed,Disabled,Available
+Eicher Pro 6028,Diesel,81,31.52,Heavy Logistics,Off-road and Dusty,Installed,Enabled,Available
+Tata Venture,CNG/Diesel,92,58.61,Passenger Transport,Moderate to Extreme,Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Electric,119,33.75,Last-Mile Delivery,Rugged Terrain,Installed,Disabled,Available
+Scania Metrolink,Electric,110,16.52,Long-Distance Highway,Varied Weather,Installed,Enabled,Unavailable
+Mercedes-Benz Super High Deck,CNG/Diesel,81,43.29,Passenger Transport,All Seasons,Not Installed,Enabled,Unavailable
+JBM CityLife Electric,CNG/Diesel,81,12.92,Urban and Highway,Rain and Heat,Installed,Disabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,108,24.64,Rural and Semi-Urban,Varied Weather,Installed,Enabled,Available
+Mahindra Bolero Camper,CNG/Diesel,69,9.05,Urban and Highway,Low Pollution Areas,Not Installed,Disabled,Unavailable
+BharatBenz 5528TT,Hybrid,69,1.31,Urban Delivery,Moderate Rural,Not Installed,Enabled,Unavailable
+BharatBenz 5528TT,Electric,115,10.69,Urban and Highway,All Seasons,Installed,Enabled,Unavailable
+BharatBenz 2823C,Diesel,66,36.06,Long-Distance Highway,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Electric,116,32.78,City Traffic,All Seasons,Installed,Disabled,Available
+Mahindra Supro,Hybrid,104,14.58,Urban Delivery,Rugged Terrain,Not Installed,Enabled,Unavailable
+Mahindra Jeeto,Electric,94,27.37,Heavy Logistics,Varied Weather,Installed,Enabled,Unavailable
+Piaggio Ape Xtra LDX,Hybrid,63,10.42,Long-Distance Highway,All Weather,Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Hybrid,99,44.62,Heavy Construction,Rugged Terrain,Not Installed,Disabled,Available
+Eicher Pro 2049,Hybrid,103,55.21,Urban and Highway,Off-road and Dusty,Installed,Enabled,Available
+Eicher Pro 3019,CNG/Diesel,107,21.92,Long-Distance Highway,Varied Weather,Installed,Enabled,Available
+Mercedes-Benz Super High Deck,Diesel,96,53.65,Rural and Semi-Urban,Rugged Terrain,Installed,Disabled,Available
+SML Isuzu Prestige Bus,Diesel,93,40.4,Last-Mile Delivery,Rugged Terrain,Installed,Enabled,Available
+Ashok Leyland Dost,CNG/Diesel,81,26.0,Urban Delivery,Low Pollution Areas,Not Installed,Disabled,Available
+Tata Starbus,Diesel,95,40.89,Heavy Logistics,Moderate Rural,Installed,Enabled,Available
+Eicher Skyline Pro 3009,Electric,119,41.12,Urban and Highway,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Eicher Pro 6028,Electric,63,10.03,Heavy Logistics,Varied Weather,Installed,Disabled,Available
+Tata Intra V30,Electric,99,54.44,Urban and Highway,Varied Weather,Not Installed,Enabled,Available
+Mahindra Jeeto,Electric,80,8.41,Urban Delivery,Rain and Heat,Installed,Enabled,Unavailable
+Tata Prima LX 3125.K,CNG/Diesel,92,34.05,Heavy Construction,Hot and Humid,Not Installed,Enabled,Available
+Tata Ace Gold,Electric,103,20.65,Heavy Logistics,Hot and Humid,Installed,Enabled,Available
+Tata Ace Gold,Petrol,63,53.24,Urban Delivery,Rugged Terrain,Installed,Enabled,Unavailable
+Force Trax Cruiser,Petrol,110,14.09,Last-Mile Delivery,Moderate to Extreme,Not Installed,Enabled,Unavailable
+BharatBenz 1217C,Hybrid,77,24.11,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Eicher Pro 6028,Petrol,106,11.53,City Traffic,Rain and Heat,Installed,Disabled,Unavailable
+Mahindra Jeeto,Petrol,87,58.99,Last-Mile Delivery,Moderate Rural,Not Installed,Disabled,Available
+Force Trax Cruiser,CNG/Diesel,112,47.83,Heavy Construction,Varied Weather,Not Installed,Disabled,Unavailable
+Isuzu D-Max,Diesel,61,33.21,Rural and Semi-Urban,Hot and Humid,Installed,Enabled,Available
+Mahindra Imperio,Diesel,91,13.28,Heavy Construction,Moderate Rural,Installed,Disabled,Unavailable
+BharatBenz Staff Bus,CNG/Diesel,114,47.3,City Traffic,Varied Weather,Installed,Enabled,Unavailable
+Volvo B9R,Electric,110,3.93,City Traffic,Low Pollution Areas,Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Petrol,60,10.11,Heavy Logistics,Hot and Humid,Installed,Disabled,Available
+Eicher Pro 2110XP,CNG/Diesel,117,51.54,Last-Mile Delivery,All Seasons,Not Installed,Enabled,Available
+Volvo B9R,CNG/Diesel,113,58.99,City Traffic,Hot and Humid,Not Installed,Disabled,Unavailable
+Maruti Eeco,CNG/Diesel,75,19.07,Last-Mile Delivery,Rain and Heat,Not Installed,Disabled,Available
+Tata Ace Gold,CNG/Diesel,97,49.99,Long-Distance Highway,Rain and Heat,Installed,Disabled,Available
+JBM CityLife Electric,CNG/Diesel,94,56.28,Heavy Logistics,Hot and Humid,Installed,Disabled,Available
+Tata Signa 5525.S,Diesel,65,33.77,City Traffic,Varied Weather,Not Installed,Disabled,Available
+Mahindra Imperio,Petrol,115,51.11,Urban and Highway,Moderate Rural,Not Installed,Disabled,Unavailable
+Mahindra Furio 7,Electric,110,23.67,Urban Delivery,All Seasons,Not Installed,Disabled,Unavailable
+Mercedes-Benz Super High Deck,Hybrid,108,21.24,Heavy Logistics,Low Pollution Areas,Installed,Disabled,Available
+Force Traveller 4020,Electric,104,15.85,Urban Delivery,All Weather,Installed,Disabled,Available
+Mahindra Maxximo Plus,Hybrid,109,9.98,Rural and Semi-Urban,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata Prima LX 3125.K,Petrol,74,20.02,Heavy Construction,All Seasons,Installed,Enabled,Unavailable
+Tata Magic Iris,CNG/Diesel,90,42.98,Heavy Construction,Rain and Heat,Not Installed,Enabled,Unavailable
+Force Trax Cruiser,Petrol,103,36.75,Rural and Semi-Urban,Hot and Humid,Not Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,Hybrid,85,15.98,City Traffic,All Seasons,Installed,Disabled,Available
+Tata Prima LX 3125.K,Electric,83,45.92,City Traffic,Varied Weather,Not Installed,Disabled,Unavailable
+Isuzu D-Max,Electric,117,6.82,Heavy Logistics,Rugged Terrain,Installed,Enabled,Unavailable
+Tata Prima LX 3125.K,Electric,115,14.7,Heavy Construction,All Seasons,Installed,Disabled,Unavailable
+BharatBenz 5528TT,CNG/Diesel,61,48.17,City Traffic,Moderate Rural,Not Installed,Enabled,Available
+Tata Ultra T.16,Diesel,77,10.81,Long-Distance Highway,Moderate Rural,Installed,Disabled,Available
+Tata Intra V30,Petrol,118,15.61,Last-Mile Delivery,All Weather,Installed,Enabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,119,49.43,Heavy Construction,Varied Weather,Not Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Diesel,60,31.6,Urban and Highway,All Seasons,Installed,Disabled,Available
+Eicher Pro 6028,Hybrid,88,54.39,Heavy Construction,Rain and Heat,Installed,Enabled,Available
+Tata Signa 5525.S,Petrol,112,2.09,Passenger Transport,Low Pollution Areas,Not Installed,Enabled,Available
+Volvo B9R,Hybrid,64,39.91,Urban Delivery,Off-road and Dusty,Installed,Disabled,Available
+Eicher Pro 2110XP,CNG/Diesel,87,11.22,Urban Delivery,Moderate to Extreme,Not Installed,Enabled,Available
+Ashok Leyland U-Truck,Petrol,66,28.93,Urban and Highway,Moderate to Extreme,Installed,Enabled,Available
+Tata Starbus,CNG/Diesel,69,36.93,Heavy Construction,Off-road and Dusty,Installed,Enabled,Unavailable
+Ashok Leyland Ecomet 1215,Diesel,67,6.72,City Traffic,All Seasons,Installed,Disabled,Unavailable
+Eicher Pro 2110XP,CNG/Diesel,116,22.37,Rural and Semi-Urban,All Weather,Not Installed,Disabled,Available
+Tata Starbus,Petrol,106,15.44,City Traffic,Moderate Rural,Not Installed,Enabled,Available
+Tata Prima LX 3125.K,Hybrid,89,34.87,Heavy Construction,Rugged Terrain,Installed,Disabled,Unavailable
+Mahindra Imperio,Petrol,106,40.98,Long-Distance Highway,Rugged Terrain,Not Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,Petrol,64,18.53,Heavy Construction,Varied Weather,Not Installed,Disabled,Unavailable
+Isuzu D-Max,Hybrid,70,58.45,Passenger Transport,Rain and Heat,Installed,Enabled,Available
+SML Isuzu Prestige Bus,Petrol,74,13.11,Passenger Transport,Hot and Humid,Installed,Disabled,Available
+Mahindra Supro,Hybrid,95,43.37,Urban Delivery,All Weather,Not Installed,Enabled,Unavailable
+Tata Venture,CNG/Diesel,90,50.56,Heavy Logistics,Rugged Terrain,Not Installed,Disabled,Available
+Volvo B9R,CNG/Diesel,103,59.98,Long-Distance Highway,All Seasons,Installed,Enabled,Unavailable
+Force Traveller Luxury,Electric,78,45.94,Last-Mile Delivery,Moderate to Extreme,Installed,Disabled,Unavailable
+BharatBenz 1217C,Diesel,95,1.63,Urban and Highway,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata LPT 1613,Petrol,83,42.39,City Traffic,All Seasons,Installed,Enabled,Unavailable
+Tata Venture,Diesel,67,49.67,Passenger Transport,Varied Weather,Not Installed,Disabled,Unavailable
+Eicher Pro 6028,Petrol,94,16.88,Long-Distance Highway,Low Pollution Areas,Installed,Enabled,Available
+Ashok Leyland Dost,Electric,68,2.25,Urban and Highway,Rugged Terrain,Installed,Disabled,Available
+SML Isuzu Prestige Bus,Hybrid,83,59.42,Urban and Highway,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Ashok Leyland Ecomet 1215,Hybrid,67,43.35,Urban Delivery,Moderate to Extreme,Installed,Disabled,Available
+Ashok Leyland Stile,CNG/Diesel,107,54.92,Urban Delivery,Rugged Terrain,Not Installed,Enabled,Available
+Piaggio Ape Xtra LDX,Diesel,83,50.29,Rural and Semi-Urban,All Weather,Installed,Disabled,Available
+Tata Signa 5525.S,Electric,84,12.95,Rural and Semi-Urban,Varied Weather,Not Installed,Enabled,Available
+Tata Prima LX 3125.K,Petrol,115,1.74,Heavy Logistics,Hot and Humid,Installed,Enabled,Available
+Volvo B9R,Electric,100,28.6,Passenger Transport,Moderate to Extreme,Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Hybrid,73,59.02,Last-Mile Delivery,Rain and Heat,Not Installed,Disabled,Available
+BharatBenz 4023T,Diesel,97,33.57,Last-Mile Delivery,All Seasons,Installed,Disabled,Unavailable
+Tata Intra V30,Diesel,100,54.18,Passenger Transport,All Seasons,Not Installed,Disabled,Unavailable
+Tata Magic Iris,Diesel,107,39.55,Rural and Semi-Urban,Moderate Rural,Not Installed,Enabled,Available
+Eicher Pro 3019,Electric,100,23.27,Passenger Transport,Rugged Terrain,Not Installed,Enabled,Available
+Tata Venture,Diesel,100,41.67,Rural and Semi-Urban,All Weather,Not Installed,Disabled,Unavailable
+Mahindra Bolero Camper,Petrol,95,7.73,Long-Distance Highway,Rugged Terrain,Not Installed,Disabled,Available
+Tata Prima LX 3125.K,Diesel,99,17.65,Long-Distance Highway,Hot and Humid,Installed,Disabled,Available
+Tata Ace Gold,Hybrid,68,32.13,Heavy Logistics,All Seasons,Installed,Disabled,Available
+Volvo B9R,Electric,74,39.15,Urban Delivery,Low Pollution Areas,Installed,Disabled,Unavailable
+Tata Venture,Hybrid,83,29.05,City Traffic,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Hybrid,98,59.04,Urban Delivery,Rugged Terrain,Installed,Enabled,Unavailable
+Tata Venture,Electric,82,51.49,Last-Mile Delivery,Rain and Heat,Not Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Electric,62,5.35,Passenger Transport,Rugged Terrain,Installed,Disabled,Unavailable
+Tata LPT 1613,CNG/Diesel,112,15.89,Long-Distance Highway,Varied Weather,Installed,Enabled,Available
+BharatBenz 2823C,Electric,117,55.21,Long-Distance Highway,Off-road and Dusty,Installed,Enabled,Available
+Mahindra Maxximo Plus,Electric,113,59.59,Heavy Construction,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Force Traveller 4020,Hybrid,83,58.78,Passenger Transport,Varied Weather,Not Installed,Disabled,Available
+Tata 407,Electric,86,52.01,Long-Distance Highway,Hot and Humid,Installed,Enabled,Unavailable
+Volvo B9R,Electric,60,15.34,Long-Distance Highway,Off-road and Dusty,Installed,Enabled,Unavailable
+Maruti Eeco,Petrol,92,52.05,City Traffic,Moderate Rural,Not Installed,Enabled,Unavailable
+Mahindra Blazo X 28,CNG/Diesel,98,8.23,City Traffic,All Weather,Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Diesel,60,53.77,Heavy Construction,Rain and Heat,Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,Electric,84,55.3,Urban and Highway,Moderate to Extreme,Installed,Enabled,Unavailable
+Ashok Leyland Partner,Diesel,83,10.65,Heavy Logistics,Rain and Heat,Installed,Disabled,Unavailable
+Mahindra Furio 7,CNG/Diesel,94,47.99,Long-Distance Highway,All Seasons,Installed,Disabled,Available
+Mahindra Blazo X 28,Diesel,60,23.21,City Traffic,Rugged Terrain,Installed,Enabled,Available
+Tata Ace Gold,CNG/Diesel,114,11.15,Passenger Transport,Moderate Rural,Installed,Enabled,Unavailable
+BharatBenz 2823C,Hybrid,85,26.65,Heavy Construction,Low Pollution Areas,Installed,Disabled,Available
+Tata 407,CNG/Diesel,96,58.52,Urban and Highway,Moderate Rural,Not Installed,Disabled,Unavailable
+Mahindra Blazo X 28,CNG/Diesel,68,59.44,Urban Delivery,Off-road and Dusty,Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Petrol,120,30.54,Passenger Transport,Varied Weather,Not Installed,Disabled,Available
+Piaggio Ape Xtra LDX,CNG/Diesel,70,15.39,Heavy Construction,Moderate Rural,Installed,Enabled,Unavailable
+Tata Signa 5525.S,Petrol,118,27.72,Long-Distance Highway,Moderate to Extreme,Installed,Enabled,Unavailable
+Mahindra Bolero Camper,Diesel,76,41.91,Last-Mile Delivery,Hot and Humid,Installed,Disabled,Available
+Maruti Eeco,Petrol,107,57.48,Passenger Transport,Rain and Heat,Installed,Disabled,Unavailable
+Eicher Pro 3019,Petrol,112,13.17,City Traffic,Moderate to Extreme,Installed,Disabled,Available
+Tata Ace Gold,Electric,97,54.91,Urban Delivery,Rugged Terrain,Not Installed,Disabled,Available
+BharatBenz 1217C,Electric,95,26.66,Urban Delivery,Rain and Heat,Not Installed,Disabled,Available
+Isuzu D-Max,Hybrid,99,55.45,Passenger Transport,Moderate to Extreme,Installed,Disabled,Unavailable
+Force Trax Cruiser,Hybrid,95,34.64,Heavy Construction,All Weather,Not Installed,Enabled,Available
+BharatBenz Staff Bus,Diesel,78,51.09,City Traffic,Varied Weather,Not Installed,Disabled,Unavailable
+Tata LPT 1613,CNG/Diesel,91,7.07,City Traffic,Off-road and Dusty,Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Electric,66,42.82,Long-Distance Highway,All Weather,Not Installed,Disabled,Unavailable
+Tata Venture,Hybrid,66,42.5,Long-Distance Highway,All Weather,Not Installed,Disabled,Unavailable
+Mahindra Jeeto,Electric,97,12.81,Urban Delivery,Moderate to Extreme,Not Installed,Disabled,Unavailable
+JBM CityLife Electric,Petrol,99,58.64,Passenger Transport,Moderate to Extreme,Installed,Disabled,Available
+Mahindra Maxximo Plus,Diesel,110,21.51,Heavy Construction,Varied Weather,Not Installed,Enabled,Available
+JBM CityLife Electric,Diesel,69,15.43,Urban Delivery,Hot and Humid,Not Installed,Disabled,Unavailable
+Force Traveller 4020,CNG/Diesel,89,26.17,Last-Mile Delivery,Rugged Terrain,Not Installed,Enabled,Unavailable
+BharatBenz Staff Bus,Petrol,77,3.34,Heavy Logistics,Off-road and Dusty,Not Installed,Disabled,Available
+Mahindra Jeeto,Hybrid,86,34.33,City Traffic,Rugged Terrain,Installed,Enabled,Unavailable
+Tata 407,CNG/Diesel,110,10.22,Urban Delivery,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata Magic Iris,Diesel,112,11.93,Rural and Semi-Urban,Off-road and Dusty,Not Installed,Enabled,Available
+Eicher Pro 3019,Diesel,98,16.26,Rural and Semi-Urban,Rain and Heat,Installed,Disabled,Unavailable
+Mahindra Furio 7,CNG/Diesel,67,46.85,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Hybrid,115,18.36,Urban Delivery,All Seasons,Not Installed,Enabled,Available
+Ashok Leyland U-Truck,Electric,93,22.49,Last-Mile Delivery,Varied Weather,Not Installed,Disabled,Unavailable
+Tata Prima LX 3125.K,Hybrid,89,11.87,Last-Mile Delivery,All Weather,Installed,Enabled,Available
+Ashok Leyland Ecomet 1215,Hybrid,91,1.99,Heavy Logistics,All Seasons,Not Installed,Disabled,Unavailable
+Tata 407,Diesel,77,47.64,Last-Mile Delivery,All Seasons,Not Installed,Disabled,Unavailable
+BharatBenz 1217C,Electric,72,56.76,City Traffic,Off-road and Dusty,Installed,Disabled,Unavailable
+Mahindra Jeeto,CNG/Diesel,115,39.54,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Petrol,82,19.73,Passenger Transport,All Weather,Not Installed,Disabled,Available
+Isuzu D-Max,CNG/Diesel,68,4.84,Urban and Highway,Moderate Rural,Installed,Disabled,Available
+Eicher Pro 6028,Diesel,78,54.99,Long-Distance Highway,Off-road and Dusty,Not Installed,Enabled,Available
+Tata 407,Petrol,78,14.79,Last-Mile Delivery,Low Pollution Areas,Installed,Disabled,Available
+Mercedes-Benz Super High Deck,Diesel,79,53.31,City Traffic,Off-road and Dusty,Installed,Enabled,Available
+Maruti Eeco,CNG/Diesel,120,50.01,City Traffic,Off-road and Dusty,Installed,Enabled,Available
+Tata Prima LX 3125.K,Diesel,73,0.52,City Traffic,Varied Weather,Not Installed,Disabled,Unavailable
+Tata 407,Electric,81,17.08,Urban and Highway,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata 407,Petrol,63,15.33,Last-Mile Delivery,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Hybrid,85,39.11,Urban Delivery,All Weather,Not Installed,Disabled,Available
+Mahindra Maxximo Plus,Electric,82,36.57,Urban and Highway,Hot and Humid,Not Installed,Enabled,Unavailable
+SML Isuzu Prestige Bus,CNG/Diesel,79,14.93,Passenger Transport,Rain and Heat,Not Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Electric,67,3.74,Long-Distance Highway,Moderate to Extreme,Not Installed,Enabled,Available
+Tata Starbus,Hybrid,85,53.51,Passenger Transport,All Seasons,Installed,Enabled,Unavailable
+Tata Magic Iris,CNG/Diesel,96,31.18,Heavy Logistics,Hot and Humid,Installed,Enabled,Available
+BharatBenz 2823C,Diesel,62,35.07,Long-Distance Highway,Low Pollution Areas,Not Installed,Disabled,Available
+Force Trax Cruiser,CNG/Diesel,101,42.85,Urban and Highway,Rain and Heat,Not Installed,Enabled,Available
+Volvo B9R,Hybrid,101,6.93,City Traffic,Moderate Rural,Installed,Disabled,Available
+Eicher Pro 2049,Electric,100,54.18,Heavy Logistics,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Scania Metrolink,Hybrid,66,15.98,City Traffic,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata Starbus,Diesel,65,51.59,Long-Distance Highway,Rugged Terrain,Installed,Disabled,Available
+Eicher Pro 6028,Hybrid,90,44.64,Passenger Transport,Hot and Humid,Installed,Disabled,Available
+Tata Ace Gold,Petrol,100,37.16,Heavy Construction,All Weather,Installed,Disabled,Unavailable
+Mahindra Furio 7,Hybrid,68,58.35,Heavy Logistics,Rain and Heat,Not Installed,Disabled,Available
+Eicher Pro 3019,CNG/Diesel,118,39.19,City Traffic,All Weather,Not Installed,Disabled,Unavailable
+Mercedes-Benz Super High Deck,CNG/Diesel,108,20.76,Passenger Transport,Rain and Heat,Installed,Disabled,Unavailable
+Tata Signa 5525.S,Petrol,83,30.93,Last-Mile Delivery,All Weather,Installed,Disabled,Unavailable
+Volvo B9R,Petrol,89,9.96,City Traffic,All Seasons,Installed,Enabled,Unavailable
+Volvo B9R,Electric,67,7.15,Heavy Construction,Rain and Heat,Installed,Disabled,Unavailable
+Tata LPT 1613,CNG/Diesel,64,23.49,Rural and Semi-Urban,All Seasons,Installed,Enabled,Unavailable
+Tata Starbus,CNG/Diesel,83,7.96,Long-Distance Highway,Rugged Terrain,Not Installed,Enabled,Available
+Tata Ace Gold,Hybrid,85,28.46,City Traffic,All Weather,Not Installed,Disabled,Available
+Force Traveller 4020,Electric,110,7.67,Heavy Logistics,Varied Weather,Not Installed,Disabled,Unavailable
+BharatBenz 2823C,Hybrid,99,20.28,Long-Distance Highway,All Seasons,Installed,Enabled,Available
+BharatBenz 5528TT,Hybrid,113,54.29,Last-Mile Delivery,Varied Weather,Not Installed,Enabled,Available
+Isuzu D-Max,Electric,96,59.07,Rural and Semi-Urban,Rain and Heat,Installed,Enabled,Available
+Mahindra Bolero Camper,CNG/Diesel,66,13.61,Passenger Transport,Hot and Humid,Installed,Enabled,Unavailable
+Eicher Pro 2049,Diesel,90,10.65,Long-Distance Highway,Moderate to Extreme,Installed,Enabled,Available
+Eicher Pro 6028,Electric,116,27.7,Passenger Transport,Hot and Humid,Installed,Disabled,Unavailable
+Mercedes-Benz Super High Deck,CNG/Diesel,95,24.03,Heavy Construction,Low Pollution Areas,Installed,Disabled,Available
+Tata Prima LX 3125.K,Diesel,104,4.62,Rural and Semi-Urban,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Force Trax Cruiser,Petrol,106,25.84,Urban and Highway,All Seasons,Not Installed,Enabled,Unavailable
+Ashok Leyland Stile,Hybrid,105,35.92,Urban Delivery,Hot and Humid,Installed,Disabled,Unavailable
+Mahindra Jeeto,Electric,62,53.12,Heavy Construction,Varied Weather,Not Installed,Disabled,Unavailable
+Tata Venture,Petrol,96,24.07,Passenger Transport,Off-road and Dusty,Not Installed,Enabled,Available
+Mahindra Imperio,Electric,92,1.95,Last-Mile Delivery,All Weather,Installed,Enabled,Unavailable
+Ashok Leyland U-Truck,Diesel,119,59.77,Heavy Construction,Hot and Humid,Not Installed,Disabled,Available
+Ashok Leyland Dost,Petrol,94,11.12,City Traffic,Moderate to Extreme,Installed,Disabled,Available
+Eicher Skyline Pro 3009,CNG/Diesel,71,24.37,Last-Mile Delivery,Low Pollution Areas,Installed,Enabled,Available
+Force Trax Cruiser,Petrol,81,50.6,Heavy Construction,Varied Weather,Installed,Enabled,Available
+Ashok Leyland Stile,Diesel,80,34.63,Rural and Semi-Urban,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Mahindra Supro,Diesel,80,7.79,Urban and Highway,Hot and Humid,Installed,Enabled,Unavailable
+BharatBenz 4023T,Hybrid,74,36.27,Heavy Construction,Moderate Rural,Installed,Disabled,Available
+Force Traveller Luxury,Diesel,120,48.3,Heavy Logistics,Rugged Terrain,Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Diesel,90,56.88,Heavy Construction,Hot and Humid,Not Installed,Disabled,Unavailable
+Mercedes-Benz Super High Deck,Hybrid,116,14.83,Urban Delivery,Hot and Humid,Not Installed,Enabled,Available
+Ashok Leyland Partner,Diesel,78,39.4,Urban and Highway,Hot and Humid,Not Installed,Enabled,Unavailable
+Tata Intra V30,CNG/Diesel,101,54.52,City Traffic,Low Pollution Areas,Not Installed,Disabled,Available
+Tata Ultra T.16,Petrol,84,14.15,Urban and Highway,All Seasons,Installed,Disabled,Available
+Eicher Pro 2049,Electric,111,13.08,Urban Delivery,Hot and Humid,Not Installed,Enabled,Unavailable
+Isuzu D-Max,Diesel,83,31.32,Urban Delivery,Moderate to Extreme,Installed,Disabled,Available
+Tata 407,Electric,109,33.37,Heavy Construction,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Tata Signa 5525.S,Electric,87,34.43,Heavy Construction,All Seasons,Installed,Disabled,Unavailable
+Ashok Leyland U-Truck,Diesel,79,2.28,Passenger Transport,Rain and Heat,Not Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,CNG/Diesel,69,23.02,City Traffic,All Seasons,Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,Electric,91,23.75,City Traffic,Varied Weather,Installed,Enabled,Unavailable
+Tata Venture,Electric,84,21.33,Urban Delivery,Hot and Humid,Not Installed,Enabled,Available
+BharatBenz Staff Bus,Electric,75,21.36,City Traffic,Moderate Rural,Not Installed,Disabled,Available
+Mahindra Imperio,Petrol,84,22.75,Last-Mile Delivery,Rain and Heat,Not Installed,Enabled,Unavailable
+SML Isuzu Prestige Bus,Hybrid,71,58.88,Heavy Logistics,All Weather,Installed,Disabled,Available
+Mercedes-Benz Super High Deck,Petrol,118,50.09,Heavy Construction,Hot and Humid,Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Diesel,100,37.3,Passenger Transport,All Seasons,Installed,Enabled,Unavailable
+Ashok Leyland Partner,Electric,89,25.82,Last-Mile Delivery,Varied Weather,Installed,Enabled,Available
+Mahindra Imperio,Petrol,64,3.25,Urban Delivery,Rugged Terrain,Not Installed,Disabled,Unavailable
+Tata Intra V30,Electric,111,6.59,Heavy Logistics,Hot and Humid,Installed,Disabled,Available
+Ashok Leyland U-Truck,Hybrid,109,56.01,Rural and Semi-Urban,Hot and Humid,Not Installed,Disabled,Available
+Tata Ultra T.16,Diesel,114,3.05,Long-Distance Highway,Low Pollution Areas,Installed,Enabled,Unavailable
+Tata Magic Iris,Electric,61,52.73,Rural and Semi-Urban,Varied Weather,Installed,Enabled,Available
+BharatBenz 1217C,Diesel,70,11.49,Urban Delivery,All Weather,Not Installed,Enabled,Unavailable
+BharatBenz 1217C,Petrol,81,5.38,Heavy Logistics,All Seasons,Not Installed,Disabled,Available
+Eicher Pro 2110XP,Electric,97,30.0,City Traffic,All Weather,Installed,Disabled,Available
+Mahindra Supro,Hybrid,71,34.5,Last-Mile Delivery,Rain and Heat,Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,Hybrid,93,27.46,Rural and Semi-Urban,All Seasons,Not Installed,Disabled,Unavailable
+Eicher Pro 6028,Electric,109,30.13,City Traffic,Moderate Rural,Installed,Disabled,Available
+Tata Starbus,Electric,73,45.87,Heavy Logistics,Moderate Rural,Not Installed,Enabled,Available
+Tata Prima LX 3125.K,Hybrid,114,15.91,Passenger Transport,Off-road and Dusty,Installed,Disabled,Available
+Mahindra Jeeto,CNG/Diesel,83,19.8,Urban Delivery,Moderate to Extreme,Not Installed,Disabled,Available
+JBM CityLife Electric,Electric,73,3.65,Urban Delivery,Rain and Heat,Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Diesel,60,16.38,City Traffic,Low Pollution Areas,Installed,Disabled,Unavailable
+Force Traveller Luxury,Diesel,77,19.04,Rural and Semi-Urban,Moderate to Extreme,Installed,Enabled,Unavailable
+Volvo B9R,Electric,96,53.13,City Traffic,Moderate Rural,Installed,Enabled,Unavailable
+BharatBenz 2823C,Electric,103,16.79,Heavy Construction,Varied Weather,Not Installed,Enabled,Unavailable
+Tata Magic Iris,Hybrid,112,54.07,Urban and Highway,Varied Weather,Not Installed,Disabled,Available
+Tata Signa 5525.S,Hybrid,87,1.37,Rural and Semi-Urban,Moderate to Extreme,Installed,Disabled,Available
+Volvo B9R,CNG/Diesel,69,6.85,City Traffic,Off-road and Dusty,Installed,Enabled,Available
+Volvo B9R,Petrol,67,45.58,City Traffic,Rugged Terrain,Not Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,Electric,117,32.0,Long-Distance Highway,Varied Weather,Not Installed,Disabled,Available
+Mahindra Bolero Camper,Electric,103,40.09,Heavy Logistics,Moderate Rural,Not Installed,Disabled,Unavailable
+Force Trax Cruiser,CNG/Diesel,89,59.53,Rural and Semi-Urban,Moderate Rural,Installed,Disabled,Available
+Mahindra Furio 7,Diesel,112,50.43,Rural and Semi-Urban,Hot and Humid,Not Installed,Disabled,Unavailable
+Tata Magic Iris,Diesel,85,31.17,Heavy Logistics,All Weather,Not Installed,Enabled,Unavailable
+Tata Ace Gold,Electric,89,18.53,Last-Mile Delivery,Low Pollution Areas,Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,Petrol,70,52.65,City Traffic,Off-road and Dusty,Not Installed,Enabled,Unavailable
+Tata LPT 1613,Diesel,62,24.07,Urban Delivery,Low Pollution Areas,Installed,Disabled,Available
+Eicher Pro 6028,Petrol,72,59.25,Urban Delivery,Moderate Rural,Not Installed,Enabled,Unavailable
+Tata Intra V30,Petrol,75,53.69,Heavy Construction,Off-road and Dusty,Installed,Disabled,Available
+Volvo B9R,Electric,65,35.31,City Traffic,All Weather,Not Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,CNG/Diesel,104,55.64,Urban and Highway,All Seasons,Not Installed,Enabled,Unavailable
+Ashok Leyland Ecomet 1215,CNG/Diesel,93,20.51,Urban and Highway,Moderate Rural,Installed,Disabled,Available
+Mercedes-Benz Super High Deck,Petrol,101,35.38,City Traffic,All Seasons,Not Installed,Enabled,Unavailable
+BharatBenz 4023T,Electric,88,31.55,Last-Mile Delivery,Low Pollution Areas,Not Installed,Disabled,Available
+Eicher Pro 6028,Petrol,107,37.06,Last-Mile Delivery,Moderate to Extreme,Installed,Disabled,Unavailable
+BharatBenz 1217C,Petrol,102,27.02,City Traffic,Rain and Heat,Not Installed,Enabled,Unavailable
+Force Traveller Luxury,Diesel,88,36.7,Urban and Highway,Varied Weather,Not Installed,Enabled,Available
+Volvo B9R,Petrol,70,52.28,Passenger Transport,All Seasons,Installed,Enabled,Unavailable
+Tata Magic Iris,Diesel,97,57.55,Urban and Highway,Varied Weather,Not Installed,Enabled,Available
+Mahindra Jeeto,Electric,65,10.5,Rural and Semi-Urban,Off-road and Dusty,Not Installed,Disabled,Available
+Mahindra Maxximo Plus,Diesel,104,18.43,Long-Distance Highway,Varied Weather,Not Installed,Disabled,Unavailable
+Mahindra Imperio,Petrol,67,29.66,Urban and Highway,Moderate Rural,Installed,Enabled,Unavailable
+Isuzu D-Max,CNG/Diesel,117,37.3,Urban Delivery,Moderate to Extreme,Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,Diesel,107,6.97,City Traffic,Rugged Terrain,Installed,Enabled,Available
+Ashok Leyland Dost,Electric,72,12.37,Long-Distance Highway,Hot and Humid,Not Installed,Enabled,Available
+BharatBenz 1217C,Diesel,103,13.89,Urban and Highway,Moderate Rural,Installed,Enabled,Available
+Eicher Pro 6028,Electric,86,3.21,Long-Distance Highway,Moderate to Extreme,Not Installed,Disabled,Available
+Ashok Leyland Dost,Diesel,83,38.67,Last-Mile Delivery,Varied Weather,Not Installed,Disabled,Unavailable
+Ashok Leyland Stile,Hybrid,62,54.74,Urban and Highway,Rain and Heat,Not Installed,Disabled,Available
+Tata Ultra T.16,Diesel,93,31.93,Heavy Construction,Off-road and Dusty,Not Installed,Disabled,Unavailable
+BharatBenz Staff Bus,Petrol,62,41.55,Long-Distance Highway,Off-road and Dusty,Installed,Enabled,Unavailable
+BharatBenz 1217C,Electric,60,54.93,Heavy Construction,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Mahindra Imperio,Hybrid,82,7.35,Urban and Highway,Off-road and Dusty,Installed,Enabled,Unavailable
+Scania Metrolink,Electric,119,11.16,Heavy Logistics,All Weather,Not Installed,Enabled,Available
+BharatBenz 2823C,Electric,103,2.47,City Traffic,Rain and Heat,Installed,Enabled,Available
+BharatBenz 1217C,CNG/Diesel,74,26.89,Heavy Construction,Rugged Terrain,Installed,Disabled,Available
+Tata Ace Gold,Diesel,120,32.99,Long-Distance Highway,Rain and Heat,Installed,Enabled,Available
+Ashok Leyland Partner,Hybrid,119,3.99,City Traffic,Rugged Terrain,Installed,Disabled,Available
+Eicher Pro 6028,Petrol,82,36.85,Urban Delivery,All Seasons,Installed,Disabled,Unavailable
+BharatBenz Staff Bus,CNG/Diesel,107,32.5,Passenger Transport,Hot and Humid,Not Installed,Enabled,Available
+Mahindra Blazo X 28,Electric,72,9.61,Urban Delivery,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Maruti Eeco,Diesel,65,11.72,Urban and Highway,Rain and Heat,Not Installed,Enabled,Unavailable
+Isuzu D-Max,Diesel,106,2.0,Urban Delivery,Varied Weather,Not Installed,Disabled,Unavailable
+Tata Prima LX 3125.K,Hybrid,108,27.96,City Traffic,All Weather,Not Installed,Enabled,Available
+Maruti Eeco,Hybrid,81,19.12,Long-Distance Highway,All Weather,Not Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,Hybrid,102,34.99,Passenger Transport,All Weather,Not Installed,Enabled,Available
+SML Isuzu Prestige Bus,Diesel,90,23.22,Heavy Construction,All Seasons,Installed,Disabled,Unavailable
+Maruti Eeco,Petrol,103,25.94,Passenger Transport,Hot and Humid,Not Installed,Enabled,Unavailable
+JBM CityLife Electric,Hybrid,73,2.91,Urban and Highway,Low Pollution Areas,Installed,Enabled,Available
+Mahindra Furio 7,CNG/Diesel,119,18.21,Passenger Transport,All Seasons,Installed,Enabled,Available
+Mercedes-Benz Super High Deck,Electric,119,21.92,Long-Distance Highway,Rugged Terrain,Not Installed,Enabled,Unavailable
+Ashok Leyland Ecomet 1215,CNG/Diesel,111,6.24,Urban and Highway,Moderate to Extreme,Not Installed,Disabled,Unavailable
+BharatBenz 5528TT,Hybrid,76,49.02,Last-Mile Delivery,Rugged Terrain,Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,Petrol,74,27.29,Heavy Logistics,All Weather,Installed,Enabled,Available
+BharatBenz 2823C,Petrol,92,12.49,Urban Delivery,Moderate Rural,Installed,Disabled,Unavailable
+Tata Magic Iris,Electric,92,48.93,Urban Delivery,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Hybrid,72,58.18,City Traffic,Rain and Heat,Installed,Enabled,Available
+Eicher Pro 2049,CNG/Diesel,108,25.16,Heavy Construction,Hot and Humid,Not Installed,Disabled,Available
+Mahindra Bolero Camper,Diesel,112,59.4,City Traffic,All Seasons,Installed,Enabled,Unavailable
+Scania Metrolink,CNG/Diesel,115,0.83,Last-Mile Delivery,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,Diesel,89,56.82,Passenger Transport,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Diesel,108,56.21,Last-Mile Delivery,Moderate to Extreme,Installed,Enabled,Available
+BharatBenz 2823C,CNG/Diesel,116,15.7,Last-Mile Delivery,All Seasons,Installed,Enabled,Available
+Ashok Leyland Dost,Hybrid,118,39.6,Heavy Logistics,All Weather,Not Installed,Disabled,Available
+Eicher Pro 6028,Diesel,80,7.61,Urban and Highway,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Tata Prima LX 3125.K,Petrol,86,23.67,City Traffic,Varied Weather,Not Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Diesel,105,49.37,Rural and Semi-Urban,Rugged Terrain,Installed,Enabled,Unavailable
+Ashok Leyland Partner,Hybrid,105,25.42,Heavy Logistics,All Weather,Installed,Enabled,Unavailable
+BharatBenz 5528TT,Electric,90,3.23,Urban and Highway,Varied Weather,Not Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Petrol,81,17.74,Passenger Transport,Hot and Humid,Installed,Disabled,Unavailable
+Mahindra Bolero Camper,Electric,75,0.95,Urban and Highway,Moderate to Extreme,Not Installed,Enabled,Available
+Ashok Leyland U-Truck,Electric,93,14.93,Urban Delivery,Hot and Humid,Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Hybrid,106,20.78,Rural and Semi-Urban,Moderate Rural,Installed,Enabled,Available
+Eicher Skyline Pro 3009,Electric,92,4.99,Urban and Highway,Rugged Terrain,Not Installed,Disabled,Available
+Eicher Pro 6028,Petrol,104,42.38,Long-Distance Highway,Off-road and Dusty,Not Installed,Disabled,Available
+Tata LPT 1613,Diesel,70,17.17,Urban Delivery,Rugged Terrain,Installed,Enabled,Available
+Mahindra Maxximo Plus,Electric,118,44.45,City Traffic,Rugged Terrain,Not Installed,Disabled,Available
+Eicher Pro 2049,Petrol,63,26.47,Last-Mile Delivery,Moderate Rural,Not Installed,Disabled,Available
+Force Trax Cruiser,CNG/Diesel,110,21.32,Heavy Construction,Low Pollution Areas,Installed,Enabled,Unavailable
+BharatBenz 5528TT,CNG/Diesel,82,11.8,Long-Distance Highway,Low Pollution Areas,Installed,Enabled,Available
+BharatBenz 1217C,Diesel,108,34.81,Long-Distance Highway,Varied Weather,Installed,Enabled,Available
+Tata Magic Iris,Hybrid,84,10.55,Long-Distance Highway,Off-road and Dusty,Installed,Disabled,Unavailable
+Ashok Leyland U-Truck,CNG/Diesel,87,38.5,Urban and Highway,Rugged Terrain,Not Installed,Enabled,Available
+Force Traveller 4020,Hybrid,98,59.4,Heavy Logistics,Low Pollution Areas,Not Installed,Disabled,Available
+Mahindra Maxximo Plus,Petrol,93,6.66,Urban and Highway,Rugged Terrain,Installed,Enabled,Available
+Eicher Pro 3019,Electric,88,24.78,City Traffic,Off-road and Dusty,Not Installed,Disabled,Unavailable
+Eicher Pro 3019,Hybrid,101,14.0,Urban and Highway,Varied Weather,Installed,Disabled,Available
+Isuzu D-Max,Electric,89,2.07,Urban and Highway,Varied Weather,Installed,Disabled,Available
+Tata Magic Iris,Hybrid,73,48.18,Heavy Logistics,Moderate Rural,Installed,Enabled,Available
+Tata Ultra T.16,CNG/Diesel,77,12.33,Rural and Semi-Urban,Hot and Humid,Not Installed,Disabled,Available
+BharatBenz 4023T,Diesel,69,6.31,Last-Mile Delivery,Hot and Humid,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Electric,83,41.63,Urban and Highway,All Seasons,Installed,Disabled,Unavailable
+Force Trax Cruiser,Electric,120,58.99,City Traffic,Hot and Humid,Not Installed,Disabled,Unavailable
+Tata Signa 5525.S,Hybrid,86,33.45,Long-Distance Highway,All Seasons,Installed,Enabled,Available
+Force Traveller Luxury,Diesel,120,19.51,City Traffic,Low Pollution Areas,Not Installed,Disabled,Available
+Force Traveller 4020,Electric,65,36.9,Urban Delivery,Moderate to Extreme,Not Installed,Enabled,Available
+Eicher Pro 2049,Hybrid,113,56.87,Passenger Transport,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Maruti Eeco,Diesel,90,35.57,Last-Mile Delivery,Low Pollution Areas,Not Installed,Disabled,Available
+Isuzu D-Max,Hybrid,74,44.0,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Available
+Eicher Pro 2110XP,Petrol,115,39.83,City Traffic,Moderate to Extreme,Installed,Disabled,Unavailable
+Tata 407,CNG/Diesel,69,37.53,Long-Distance Highway,Off-road and Dusty,Installed,Disabled,Unavailable
+Mahindra Imperio,Petrol,119,3.93,City Traffic,Rain and Heat,Not Installed,Disabled,Available
+Eicher Pro 2110XP,Electric,108,5.9,City Traffic,Hot and Humid,Not Installed,Enabled,Unavailable
+Mercedes-Benz Super High Deck,Electric,67,43.43,Rural and Semi-Urban,Off-road and Dusty,Installed,Disabled,Unavailable
+Mahindra Supro,Diesel,83,36.06,Heavy Logistics,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Eicher Pro 2110XP,Hybrid,108,43.06,Last-Mile Delivery,Off-road and Dusty,Installed,Enabled,Unavailable
+Tata 407,Diesel,89,24.95,Rural and Semi-Urban,Hot and Humid,Not Installed,Enabled,Available
+Tata Magic Iris,Diesel,73,40.03,Urban and Highway,Hot and Humid,Installed,Disabled,Available
+SML Isuzu Prestige Bus,Electric,103,53.63,Urban Delivery,Rugged Terrain,Not Installed,Disabled,Available
+BharatBenz 5528TT,Diesel,111,30.99,Urban Delivery,Rain and Heat,Installed,Disabled,Unavailable
+BharatBenz 2823C,Hybrid,111,55.91,Rural and Semi-Urban,Varied Weather,Installed,Enabled,Unavailable
+Tata Ultra T.16,Diesel,97,36.13,Passenger Transport,Moderate Rural,Installed,Disabled,Available
+Tata Signa 5525.S,CNG/Diesel,117,22.7,Last-Mile Delivery,Hot and Humid,Not Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,Hybrid,68,3.98,Urban and Highway,All Seasons,Installed,Enabled,Unavailable
+BharatBenz 4023T,Diesel,75,18.66,Passenger Transport,Off-road and Dusty,Not Installed,Enabled,Available
+Tata Intra V30,Petrol,90,52.25,Passenger Transport,Off-road and Dusty,Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,CNG/Diesel,97,54.11,Rural and Semi-Urban,Rain and Heat,Not Installed,Disabled,Available
+Piaggio Ape Xtra LDX,Petrol,91,31.65,Heavy Construction,All Weather,Installed,Disabled,Unavailable
+Force Traveller 4020,Petrol,116,4.04,Last-Mile Delivery,Rugged Terrain,Installed,Disabled,Available
+Tata Starbus,Diesel,83,54.79,Heavy Logistics,All Seasons,Installed,Disabled,Available
+Eicher Pro 2110XP,Diesel,116,8.29,Urban and Highway,Hot and Humid,Not Installed,Enabled,Unavailable
+Tata LPT 1613,Diesel,66,53.21,Heavy Logistics,Rugged Terrain,Installed,Disabled,Available
+Force Traveller Luxury,Diesel,94,10.63,Long-Distance Highway,Rain and Heat,Not Installed,Disabled,Available
+Mahindra Maxximo Plus,CNG/Diesel,117,21.75,City Traffic,Moderate Rural,Not Installed,Enabled,Unavailable
+Volvo B9R,Diesel,70,4.58,Heavy Logistics,Rugged Terrain,Not Installed,Enabled,Available
+Isuzu D-Max,Petrol,88,41.0,Long-Distance Highway,Hot and Humid,Not Installed,Disabled,Unavailable
+Tata Starbus,Diesel,71,9.11,Passenger Transport,Hot and Humid,Installed,Enabled,Available
+Eicher Pro 3019,Hybrid,110,14.57,Passenger Transport,All Seasons,Installed,Enabled,Unavailable
+Ashok Leyland Partner,CNG/Diesel,70,50.4,Urban Delivery,Varied Weather,Installed,Disabled,Available
+Eicher Pro 2110XP,CNG/Diesel,99,15.34,Long-Distance Highway,All Seasons,Not Installed,Enabled,Available
+Ashok Leyland Partner,Petrol,116,56.48,Urban and Highway,Rain and Heat,Not Installed,Enabled,Unavailable
+Force Trax Cruiser,Hybrid,105,56.79,Urban and Highway,Low Pollution Areas,Not Installed,Disabled,Available
+Eicher Pro 3019,Petrol,81,31.11,City Traffic,All Seasons,Not Installed,Enabled,Unavailable
+Ashok Leyland Dost,CNG/Diesel,70,59.23,Heavy Logistics,All Seasons,Installed,Disabled,Available
+BharatBenz 2823C,Electric,79,34.29,Urban Delivery,Off-road and Dusty,Installed,Enabled,Unavailable
+Tata 407,Petrol,81,53.65,Passenger Transport,Hot and Humid,Not Installed,Disabled,Available
+Mercedes-Benz Super High Deck,Petrol,84,43.25,Heavy Logistics,Low Pollution Areas,Installed,Disabled,Unavailable
+BharatBenz 1217C,Petrol,96,52.49,Long-Distance Highway,Low Pollution Areas,Installed,Enabled,Available
+Mahindra Furio 7,Hybrid,98,42.2,Urban and Highway,Moderate Rural,Not Installed,Disabled,Available
+BharatBenz 2823C,Petrol,69,46.2,Long-Distance Highway,All Seasons,Not Installed,Disabled,Available
+Tata Magic Iris,Petrol,107,26.07,Urban and Highway,Moderate Rural,Installed,Enabled,Unavailable
+Eicher Pro 2049,Petrol,114,15.73,Urban Delivery,Hot and Humid,Not Installed,Disabled,Unavailable
+Force Traveller Luxury,CNG/Diesel,91,20.69,Long-Distance Highway,Moderate Rural,Installed,Disabled,Available
+Tata Venture,Hybrid,64,59.12,Heavy Construction,Hot and Humid,Installed,Disabled,Unavailable
+Mahindra Maxximo Plus,Hybrid,115,19.53,City Traffic,Moderate Rural,Not Installed,Enabled,Unavailable
+BharatBenz 5528TT,Hybrid,97,45.17,Urban Delivery,Rain and Heat,Not Installed,Enabled,Unavailable
+BharatBenz 5528TT,CNG/Diesel,60,56.27,City Traffic,Moderate Rural,Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,CNG/Diesel,102,10.79,Passenger Transport,Moderate to Extreme,Not Installed,Disabled,Available
+Tata 407,CNG/Diesel,94,2.86,Heavy Logistics,Moderate to Extreme,Installed,Enabled,Available
+Mahindra Supro,Petrol,95,15.43,Long-Distance Highway,All Seasons,Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,Hybrid,89,25.72,Urban and Highway,Rain and Heat,Not Installed,Disabled,Available
+Mahindra Bolero Camper,Petrol,74,27.06,Urban Delivery,Moderate Rural,Not Installed,Disabled,Unavailable
+Tata Ultra T.16,Petrol,96,4.85,Urban Delivery,Low Pollution Areas,Not Installed,Enabled,Available
+Force Traveller 4020,Hybrid,81,17.12,Rural and Semi-Urban,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Diesel,75,55.78,Last-Mile Delivery,Rugged Terrain,Not Installed,Disabled,Available
+Ashok Leyland Stile,CNG/Diesel,107,17.17,City Traffic,Moderate Rural,Not Installed,Enabled,Available
+JBM CityLife Electric,CNG/Diesel,108,33.67,Urban and Highway,Low Pollution Areas,Installed,Disabled,Available
+JBM CityLife Electric,Hybrid,86,57.82,Urban Delivery,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Mahindra Bolero Pik-Up,CNG/Diesel,74,11.92,Urban and Highway,All Weather,Installed,Enabled,Unavailable
+Ashok Leyland Partner,Diesel,100,40.6,Last-Mile Delivery,Rain and Heat,Installed,Enabled,Available
+Tata Starbus,Petrol,84,8.82,City Traffic,All Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Partner,Diesel,92,49.99,Last-Mile Delivery,Off-road and Dusty,Installed,Enabled,Available
+Isuzu D-Max,Electric,77,28.02,City Traffic,Rugged Terrain,Not Installed,Disabled,Unavailable
+Ashok Leyland U-Truck,CNG/Diesel,80,24.36,Urban and Highway,All Seasons,Installed,Enabled,Available
+Mahindra Imperio,Electric,85,20.7,City Traffic,Varied Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Dost,CNG/Diesel,106,10.53,Long-Distance Highway,Moderate to Extreme,Not Installed,Enabled,Available
+Force Trax Cruiser,Diesel,67,23.97,Last-Mile Delivery,Varied Weather,Not Installed,Enabled,Unavailable
+BharatBenz 4023T,Hybrid,97,15.41,Rural and Semi-Urban,Low Pollution Areas,Installed,Disabled,Unavailable
+Tata Signa 5525.S,Diesel,112,14.55,Heavy Logistics,Moderate to Extreme,Not Installed,Disabled,Unavailable
+JBM CityLife Electric,Petrol,63,19.6,Urban Delivery,Low Pollution Areas,Installed,Disabled,Unavailable
+BharatBenz 5528TT,CNG/Diesel,93,31.46,Rural and Semi-Urban,Off-road and Dusty,Not Installed,Enabled,Available
+Scania Metrolink,Electric,118,57.0,Urban Delivery,All Weather,Installed,Disabled,Unavailable
+JBM CityLife Electric,Electric,97,21.96,Long-Distance Highway,Moderate Rural,Installed,Enabled,Available
+Tata Intra V30,Petrol,102,7.5,City Traffic,Hot and Humid,Not Installed,Disabled,Available
+Tata Intra V30,Hybrid,104,54.32,Urban Delivery,Rugged Terrain,Not Installed,Enabled,Available
+Eicher Pro 2110XP,Hybrid,91,0.96,Last-Mile Delivery,Moderate Rural,Installed,Enabled,Unavailable
+Tata Magic Iris,Petrol,101,52.53,Heavy Logistics,Rugged Terrain,Not Installed,Disabled,Unavailable
+Mahindra Imperio,Hybrid,109,35.27,Passenger Transport,Varied Weather,Not Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Hybrid,101,46.06,Rural and Semi-Urban,All Weather,Installed,Enabled,Available
+JBM CityLife Electric,Petrol,107,13.94,City Traffic,Varied Weather,Installed,Enabled,Available
+Mercedes-Benz Super High Deck,Diesel,110,24.7,Heavy Logistics,Moderate to Extreme,Not Installed,Disabled,Unavailable
+BharatBenz 2823C,Hybrid,85,52.82,Passenger Transport,Moderate to Extreme,Installed,Enabled,Unavailable
+BharatBenz 1217C,Electric,68,43.34,City Traffic,Rain and Heat,Installed,Enabled,Available
+BharatBenz 2823C,Hybrid,120,9.1,Heavy Construction,Moderate to Extreme,Installed,Enabled,Available
+Piaggio Ape Xtra LDX,Hybrid,110,41.31,Passenger Transport,Rain and Heat,Not Installed,Disabled,Unavailable
+Ashok Leyland Partner,Diesel,112,8.7,Heavy Construction,All Weather,Installed,Disabled,Available
+Volvo B9R,Petrol,111,41.53,Urban Delivery,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Ashok Leyland Dost,Diesel,120,7.49,City Traffic,Rugged Terrain,Not Installed,Enabled,Unavailable
+BharatBenz 4023T,Electric,98,41.71,Heavy Construction,Rugged Terrain,Not Installed,Disabled,Unavailable
+Tata Signa 5525.S,Petrol,116,7.65,Urban Delivery,Rain and Heat,Not Installed,Enabled,Available
+Tata LPT 1613,CNG/Diesel,79,8.03,City Traffic,All Weather,Not Installed,Disabled,Available
+Tata Ace Gold,Electric,101,1.71,Urban Delivery,Varied Weather,Not Installed,Enabled,Available
+Tata LPT 1613,Petrol,114,11.23,Passenger Transport,Moderate to Extreme,Installed,Disabled,Unavailable
+Mahindra Imperio,Hybrid,67,50.43,Urban Delivery,Hot and Humid,Not Installed,Disabled,Unavailable
+Tata 407,CNG/Diesel,118,45.87,City Traffic,Off-road and Dusty,Installed,Enabled,Unavailable
+Maruti Eeco,Electric,63,59.96,Passenger Transport,Moderate to Extreme,Installed,Enabled,Available
+BharatBenz 1217C,Electric,94,59.22,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Unavailable
+Tata Ultra T.16,Electric,90,8.38,Urban Delivery,Off-road and Dusty,Installed,Disabled,Unavailable
+Mahindra Furio 7,Hybrid,64,5.72,Urban Delivery,Moderate Rural,Not Installed,Enabled,Unavailable
+Tata LPT 1613,Hybrid,60,17.52,Last-Mile Delivery,Moderate to Extreme,Installed,Disabled,Unavailable
+JBM CityLife Electric,Hybrid,69,16.46,Urban Delivery,Off-road and Dusty,Not Installed,Enabled,Unavailable
+JBM CityLife Electric,Electric,112,40.56,Urban and Highway,Hot and Humid,Installed,Enabled,Unavailable
+Ashok Leyland Stile,CNG/Diesel,75,5.47,Long-Distance Highway,Moderate to Extreme,Installed,Disabled,Available
+Mahindra Imperio,Hybrid,112,37.96,Urban Delivery,Hot and Humid,Installed,Enabled,Available
+Mahindra Jeeto,CNG/Diesel,100,49.0,Long-Distance Highway,Low Pollution Areas,Not Installed,Disabled,Available
+Force Traveller Luxury,Hybrid,98,50.45,Urban Delivery,Varied Weather,Installed,Disabled,Unavailable
+Eicher Pro 3019,Hybrid,80,41.18,City Traffic,Varied Weather,Not Installed,Disabled,Unavailable
+JBM CityLife Electric,Hybrid,96,16.3,Urban and Highway,Moderate Rural,Not Installed,Disabled,Unavailable
+BharatBenz Staff Bus,CNG/Diesel,77,48.6,Urban Delivery,Off-road and Dusty,Not Installed,Disabled,Available
+SML Isuzu Prestige Bus,Hybrid,91,12.39,Urban Delivery,Varied Weather,Not Installed,Disabled,Available
+Tata Intra V30,Petrol,112,43.27,Urban Delivery,All Seasons,Not Installed,Disabled,Unavailable
+Tata Ultra T.16,Petrol,91,25.98,Passenger Transport,Rain and Heat,Installed,Disabled,Available
+Isuzu D-Max,Hybrid,88,54.77,Heavy Logistics,All Weather,Installed,Disabled,Available
+Tata Prima LX 3125.K,CNG/Diesel,115,36.85,Passenger Transport,Hot and Humid,Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Petrol,89,25.5,Urban and Highway,All Seasons,Not Installed,Enabled,Available
+BharatBenz 4023T,Diesel,117,14.51,Heavy Construction,Hot and Humid,Installed,Enabled,Available
+Tata Signa 5525.S,Petrol,97,59.61,Passenger Transport,All Weather,Not Installed,Disabled,Available
+Mahindra Bolero Camper,Diesel,101,11.42,Long-Distance Highway,Moderate Rural,Installed,Enabled,Unavailable
+Tata Prima LX 3125.K,Petrol,89,12.08,Last-Mile Delivery,Moderate Rural,Installed,Disabled,Unavailable
+Tata Starbus,Diesel,103,17.05,Urban and Highway,Low Pollution Areas,Installed,Enabled,Unavailable
+BharatBenz 2823C,Electric,86,18.3,Urban and Highway,Hot and Humid,Not Installed,Enabled,Unavailable
+Ashok Leyland Dost,Electric,61,24.75,Rural and Semi-Urban,Rugged Terrain,Not Installed,Enabled,Available
+Eicher Pro 2110XP,CNG/Diesel,89,25.1,Passenger Transport,Rain and Heat,Installed,Disabled,Unavailable
+Piaggio Ape Xtra LDX,Hybrid,118,6.82,Urban Delivery,Rain and Heat,Installed,Disabled,Available
+JBM CityLife Electric,Electric,63,8.86,Heavy Construction,All Seasons,Not Installed,Enabled,Unavailable
+BharatBenz 4023T,Electric,86,17.28,Rural and Semi-Urban,Hot and Humid,Not Installed,Enabled,Available
+Ashok Leyland Stile,Hybrid,112,44.44,City Traffic,Rugged Terrain,Not Installed,Disabled,Available
+Volvo B9R,CNG/Diesel,77,13.46,City Traffic,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Diesel,117,53.56,Heavy Logistics,All Seasons,Not Installed,Enabled,Unavailable
+Mahindra Supro,Diesel,89,57.15,Heavy Construction,All Seasons,Installed,Disabled,Unavailable
+BharatBenz 2823C,Hybrid,92,52.63,Urban Delivery,Off-road and Dusty,Installed,Enabled,Available
+Mahindra Bolero Camper,CNG/Diesel,81,45.76,Last-Mile Delivery,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Mahindra Maxximo Plus,Electric,82,22.16,Heavy Construction,Moderate Rural,Not Installed,Enabled,Available
+Tata 407,Diesel,107,22.89,Heavy Logistics,Varied Weather,Installed,Disabled,Available
+Piaggio Ape Xtra LDX,Electric,100,25.7,City Traffic,Rain and Heat,Installed,Enabled,Available
+Force Traveller 4020,Electric,91,3.68,Last-Mile Delivery,Rain and Heat,Not Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,Hybrid,99,35.6,Urban Delivery,All Seasons,Installed,Disabled,Unavailable
+BharatBenz 5528TT,Hybrid,76,40.89,Urban and Highway,All Weather,Not Installed,Enabled,Available
+SML Isuzu Prestige Bus,CNG/Diesel,86,7.17,Urban Delivery,Varied Weather,Not Installed,Disabled,Available
+Tata Magic Iris,Petrol,75,6.19,Urban and Highway,All Seasons,Installed,Disabled,Unavailable
+Mahindra Blazo X 28,CNG/Diesel,115,52.53,Long-Distance Highway,Low Pollution Areas,Installed,Disabled,Unavailable
+Eicher Pro 3019,Hybrid,102,55.03,Long-Distance Highway,All Seasons,Not Installed,Enabled,Available
+Eicher Skyline Pro 3009,Hybrid,112,14.19,Heavy Logistics,Rain and Heat,Installed,Disabled,Available
+Ashok Leyland U-Truck,Electric,67,27.65,Urban Delivery,All Weather,Not Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Petrol,93,11.71,Passenger Transport,Low Pollution Areas,Installed,Enabled,Unavailable
+Tata Venture,Hybrid,78,9.51,Heavy Construction,Off-road and Dusty,Not Installed,Disabled,Available
+Tata Signa 5525.S,Hybrid,79,4.63,Urban Delivery,Hot and Humid,Not Installed,Disabled,Available
+Tata Ultra T.16,Diesel,93,30.72,Passenger Transport,Moderate to Extreme,Installed,Disabled,Available
+Tata Intra V30,CNG/Diesel,75,29.25,Last-Mile Delivery,Hot and Humid,Installed,Disabled,Available
+BharatBenz 5528TT,CNG/Diesel,89,21.24,Heavy Logistics,All Weather,Installed,Disabled,Unavailable
+Mahindra Supro,Electric,117,43.98,Last-Mile Delivery,Low Pollution Areas,Installed,Enabled,Unavailable
+Mahindra Bolero Camper,Electric,89,48.71,Urban and Highway,Moderate to Extreme,Not Installed,Disabled,Unavailable
+BharatBenz 1217C,Electric,118,37.29,Heavy Logistics,Moderate Rural,Not Installed,Disabled,Available
+Eicher Skyline Pro 3009,Petrol,90,17.21,Rural and Semi-Urban,Hot and Humid,Not Installed,Enabled,Available
+Tata Starbus,Electric,94,46.64,Passenger Transport,All Weather,Installed,Disabled,Available
+Volvo B9R,Petrol,95,38.82,Urban and Highway,All Seasons,Installed,Disabled,Available
+Force Traveller 4020,CNG/Diesel,77,20.08,Last-Mile Delivery,Low Pollution Areas,Installed,Disabled,Available
+Tata Ultra T.16,Diesel,112,54.46,City Traffic,Varied Weather,Not Installed,Disabled,Available
+Tata Ace Gold,Diesel,81,6.14,Heavy Logistics,Moderate Rural,Not Installed,Enabled,Unavailable
+BharatBenz 2823C,Electric,119,58.09,City Traffic,All Seasons,Not Installed,Enabled,Unavailable
+Eicher Pro 6028,CNG/Diesel,86,31.14,Passenger Transport,All Seasons,Not Installed,Enabled,Unavailable
+Mahindra Bolero Pik-Up,CNG/Diesel,65,16.2,Long-Distance Highway,All Weather,Not Installed,Disabled,Unavailable
+BharatBenz 4023T,Petrol,75,35.06,Urban Delivery,Off-road and Dusty,Installed,Disabled,Available
+Ashok Leyland Partner,Petrol,112,39.09,Urban Delivery,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Mercedes-Benz Super High Deck,Hybrid,106,25.0,Heavy Logistics,Moderate to Extreme,Not Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,Hybrid,74,39.26,Rural and Semi-Urban,Off-road and Dusty,Not Installed,Enabled,Unavailable
+Force Trax Cruiser,Hybrid,64,31.09,Passenger Transport,Moderate Rural,Installed,Enabled,Unavailable
+Mercedes-Benz Super High Deck,Hybrid,119,59.66,Heavy Logistics,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Eicher Pro 2049,Electric,89,17.22,Passenger Transport,Moderate to Extreme,Installed,Enabled,Available
+Eicher Pro 2110XP,CNG/Diesel,60,2.27,Heavy Construction,Moderate Rural,Not Installed,Disabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,82,9.31,Heavy Logistics,Rain and Heat,Installed,Disabled,Unavailable
+Ashok Leyland Ecomet 1215,Diesel,117,29.5,City Traffic,Rain and Heat,Installed,Disabled,Available
+BharatBenz 5528TT,Hybrid,100,30.3,Heavy Logistics,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Tata Magic Iris,Electric,101,2.3,Passenger Transport,All Weather,Not Installed,Enabled,Unavailable
+Tata Starbus,Hybrid,75,12.82,Urban Delivery,Varied Weather,Installed,Disabled,Unavailable
+Maruti Eeco,Diesel,103,39.94,Urban and Highway,All Seasons,Installed,Enabled,Unavailable
+Tata Signa 5525.S,Diesel,86,38.8,Heavy Construction,Low Pollution Areas,Installed,Enabled,Available
+Mahindra Furio 7,Petrol,93,10.5,Long-Distance Highway,All Weather,Installed,Enabled,Available
+BharatBenz 1217C,Hybrid,69,35.65,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Unavailable
+Tata 407,Diesel,116,1.06,Heavy Logistics,Rugged Terrain,Not Installed,Disabled,Unavailable
+Mahindra Blazo X 28,Diesel,60,18.03,Urban Delivery,All Seasons,Installed,Disabled,Unavailable
+Tata Venture,Petrol,64,56.52,Urban Delivery,Rain and Heat,Not Installed,Disabled,Available
+Mercedes-Benz Super High Deck,Diesel,118,27.56,Heavy Construction,Moderate Rural,Not Installed,Enabled,Available
+Tata Prima LX 3125.K,Electric,91,15.48,Heavy Logistics,Varied Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Ecomet 1215,Hybrid,113,21.57,Heavy Logistics,Low Pollution Areas,Installed,Enabled,Available
+Mahindra Maxximo Plus,Diesel,108,35.27,Heavy Logistics,Rugged Terrain,Installed,Enabled,Available
+Ashok Leyland U-Truck,Hybrid,116,9.75,Urban and Highway,Hot and Humid,Installed,Enabled,Unavailable
+Tata Magic Iris,Petrol,95,59.02,Last-Mile Delivery,Rugged Terrain,Installed,Disabled,Available
+Tata Venture,Petrol,98,44.47,Urban and Highway,Moderate to Extreme,Not Installed,Disabled,Available
+Tata Starbus,Hybrid,70,29.51,Rural and Semi-Urban,Rain and Heat,Not Installed,Disabled,Available
+Eicher Pro 2049,Petrol,75,3.35,Heavy Logistics,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Hybrid,85,45.61,Heavy Logistics,Rain and Heat,Installed,Enabled,Available
+Tata Prima LX 3125.K,Electric,82,28.51,Heavy Logistics,Moderate to Extreme,Installed,Disabled,Unavailable
+BharatBenz Staff Bus,Diesel,97,56.51,Last-Mile Delivery,Off-road and Dusty,Not Installed,Disabled,Available
+Tata Magic Iris,Electric,78,11.78,Heavy Logistics,All Seasons,Installed,Disabled,Available
+Tata Intra V30,Diesel,93,50.02,Long-Distance Highway,All Seasons,Not Installed,Disabled,Available
+Mahindra Blazo X 28,CNG/Diesel,61,47.85,Urban and Highway,Varied Weather,Installed,Disabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,91,23.74,Rural and Semi-Urban,Rugged Terrain,Not Installed,Disabled,Available
+SML Isuzu Prestige Bus,CNG/Diesel,75,51.53,Heavy Logistics,Rain and Heat,Installed,Enabled,Unavailable
+Volvo B9R,Diesel,77,36.86,City Traffic,Hot and Humid,Not Installed,Enabled,Unavailable
+Tata Starbus,Petrol,86,5.81,Urban and Highway,Moderate to Extreme,Installed,Disabled,Unavailable
+Ashok Leyland Ecomet 1215,Diesel,89,6.55,Heavy Construction,Moderate to Extreme,Installed,Disabled,Available
+Mahindra Jeeto,Petrol,106,54.2,Urban Delivery,Moderate to Extreme,Installed,Enabled,Available
+Tata Ace Gold,CNG/Diesel,104,0.71,Urban and Highway,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Petrol,98,39.46,Heavy Logistics,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Tata Signa 5525.S,Hybrid,79,57.92,Rural and Semi-Urban,Low Pollution Areas,Installed,Disabled,Unavailable
+Volvo B9R,Electric,78,51.48,Passenger Transport,Hot and Humid,Not Installed,Enabled,Unavailable
+Volvo B9R,Electric,72,44.41,Last-Mile Delivery,Moderate Rural,Installed,Disabled,Available
+Tata Ultra T.16,Diesel,112,34.02,Long-Distance Highway,Moderate Rural,Installed,Disabled,Unavailable
+Tata Ace Gold,Petrol,86,27.08,Heavy Construction,Varied Weather,Not Installed,Enabled,Available
+Ashok Leyland Stile,Hybrid,69,46.06,Rural and Semi-Urban,Varied Weather,Not Installed,Disabled,Unavailable
+Isuzu D-Max,Hybrid,97,50.58,Last-Mile Delivery,Off-road and Dusty,Not Installed,Enabled,Available
+Mahindra Supro,Electric,113,52.51,Passenger Transport,All Seasons,Installed,Enabled,Unavailable
+Mahindra Furio 7,Hybrid,74,56.18,City Traffic,Off-road and Dusty,Not Installed,Enabled,Available
+Tata Starbus,Electric,102,17.43,Long-Distance Highway,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Tata Signa 5525.S,Electric,102,50.46,Urban Delivery,Low Pollution Areas,Not Installed,Disabled,Unavailable
+Ashok Leyland Dost,Diesel,104,19.96,City Traffic,Hot and Humid,Not Installed,Disabled,Unavailable
+Eicher Pro 2049,Hybrid,96,4.37,Long-Distance Highway,Rain and Heat,Not Installed,Disabled,Available
+Tata Prima LX 3125.K,Petrol,115,38.43,Passenger Transport,Moderate to Extreme,Not Installed,Disabled,Unavailable
+Mahindra Jeeto,Diesel,69,39.85,Heavy Logistics,Moderate Rural,Not Installed,Disabled,Available
+Mahindra Blazo X 28,Electric,89,17.1,Urban Delivery,Hot and Humid,Installed,Disabled,Available
+Tata Starbus,Diesel,87,3.0,Long-Distance Highway,All Weather,Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Petrol,92,51.62,Long-Distance Highway,All Seasons,Not Installed,Enabled,Available
+Tata Signa 5525.S,CNG/Diesel,116,29.18,City Traffic,Hot and Humid,Installed,Disabled,Available
+Ashok Leyland Ecomet 1215,CNG/Diesel,101,1.48,Rural and Semi-Urban,Moderate Rural,Not Installed,Disabled,Unavailable
+JBM CityLife Electric,Diesel,87,3.51,Passenger Transport,Varied Weather,Installed,Enabled,Available
+Isuzu D-Max,Hybrid,108,10.41,Passenger Transport,All Seasons,Installed,Enabled,Available
+Mahindra Maxximo Plus,Electric,102,42.3,Urban and Highway,Rain and Heat,Not Installed,Disabled,Available
+Mahindra Blazo X 28,Hybrid,86,35.82,Long-Distance Highway,Moderate to Extreme,Installed,Disabled,Available
+Tata Intra V30,Hybrid,96,36.76,Urban and Highway,Low Pollution Areas,Not Installed,Disabled,Available
+Piaggio Ape Xtra LDX,Diesel,80,9.7,Urban Delivery,Moderate to Extreme,Installed,Disabled,Available
+Eicher Pro 2110XP,Diesel,88,25.61,Long-Distance Highway,Rugged Terrain,Not Installed,Enabled,Unavailable
+BharatBenz 2823C,CNG/Diesel,92,5.33,Heavy Logistics,Rugged Terrain,Not Installed,Disabled,Unavailable
+BharatBenz 5528TT,Diesel,60,40.44,Passenger Transport,Varied Weather,Installed,Disabled,Unavailable
+BharatBenz 5528TT,CNG/Diesel,96,12.2,Heavy Construction,Rugged Terrain,Not Installed,Disabled,Available
+Eicher Pro 6028,Electric,113,16.91,Urban and Highway,Rugged Terrain,Installed,Enabled,Unavailable
+Tata Magic Iris,Hybrid,80,45.45,Heavy Logistics,Varied Weather,Installed,Disabled,Unavailable
+Tata Starbus,CNG/Diesel,66,14.24,City Traffic,Moderate Rural,Installed,Disabled,Available
+Force Trax Cruiser,CNG/Diesel,96,46.7,City Traffic,Moderate Rural,Not Installed,Enabled,Unavailable
+Tata Intra V30,Diesel,85,49.21,City Traffic,Rain and Heat,Not Installed,Disabled,Unavailable
+Mercedes-Benz Super High Deck,Petrol,113,32.64,City Traffic,All Weather,Installed,Enabled,Unavailable
+Eicher Pro 2049,CNG/Diesel,65,5.15,Long-Distance Highway,Moderate Rural,Not Installed,Enabled,Unavailable
+Isuzu D-Max,Electric,75,38.4,Heavy Construction,Rain and Heat,Not Installed,Disabled,Unavailable
+Ashok Leyland Ecomet 1215,Petrol,87,37.33,Urban Delivery,Varied Weather,Installed,Enabled,Available
+Eicher Pro 2049,Diesel,113,17.96,Urban and Highway,All Seasons,Installed,Disabled,Unavailable
+Maruti Eeco,Hybrid,70,47.93,Urban Delivery,Rain and Heat,Not Installed,Enabled,Available
+Eicher Pro 2049,CNG/Diesel,61,35.85,Urban Delivery,All Weather,Not Installed,Disabled,Unavailable
+BharatBenz Staff Bus,Hybrid,117,27.92,Last-Mile Delivery,Rain and Heat,Not Installed,Enabled,Unavailable
+SML Isuzu Prestige Bus,Diesel,70,51.0,Passenger Transport,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Eicher Pro 2049,Electric,113,23.59,Heavy Logistics,Varied Weather,Not Installed,Enabled,Unavailable
+Mahindra Blazo X 28,Hybrid,107,13.69,Urban Delivery,All Weather,Not Installed,Enabled,Unavailable
+Mahindra Imperio,Petrol,78,51.29,Last-Mile Delivery,Hot and Humid,Installed,Disabled,Available
+Piaggio Ape Xtra LDX,Petrol,68,43.74,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Available
+Mahindra Maxximo Plus,Petrol,96,4.12,Passenger Transport,All Weather,Not Installed,Disabled,Available
+Tata 407,Diesel,84,31.45,Heavy Logistics,Moderate to Extreme,Installed,Enabled,Available
+Volvo B9R,Hybrid,120,58.82,Long-Distance Highway,Low Pollution Areas,Installed,Enabled,Unavailable
+Tata Starbus,CNG/Diesel,102,41.53,Heavy Construction,Rugged Terrain,Not Installed,Enabled,Unavailable
+Volvo B9R,Hybrid,68,21.18,City Traffic,Rugged Terrain,Installed,Enabled,Available
+Eicher Pro 6028,Petrol,110,11.77,Heavy Construction,Rain and Heat,Installed,Enabled,Available
+Force Trax Cruiser,CNG/Diesel,60,23.87,Heavy Construction,All Weather,Not Installed,Disabled,Unavailable
+SML Isuzu Prestige Bus,CNG/Diesel,92,41.81,Long-Distance Highway,Rugged Terrain,Installed,Enabled,Available
+Volvo B9R,Electric,112,19.18,Heavy Construction,All Weather,Not Installed,Disabled,Available
+Tata Prima LX 3125.K,CNG/Diesel,92,52.04,City Traffic,Hot and Humid,Not Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,CNG/Diesel,92,33.88,Passenger Transport,All Seasons,Installed,Disabled,Available
+Mahindra Blazo X 28,Diesel,80,28.19,Rural and Semi-Urban,Low Pollution Areas,Not Installed,Enabled,Available
+Ashok Leyland Ecomet 1215,CNG/Diesel,60,41.37,Rural and Semi-Urban,Varied Weather,Not Installed,Enabled,Available
+Tata Magic Iris,CNG/Diesel,96,55.2,Heavy Logistics,Moderate to Extreme,Not Installed,Enabled,Unavailable
+Eicher Pro 3019,Electric,78,16.25,City Traffic,Moderate to Extreme,Installed,Enabled,Available
+Force Traveller 4020,CNG/Diesel,94,57.09,City Traffic,Rain and Heat,Installed,Disabled,Available
+Tata Ultra T.16,CNG/Diesel,73,6.12,Long-Distance Highway,Moderate to Extreme,Installed,Enabled,Unavailable
+BharatBenz 4023T,CNG/Diesel,66,43.44,Urban and Highway,Moderate to Extreme,Not Installed,Enabled,Available
+Mahindra Jeeto,Diesel,72,39.01,City Traffic,Moderate to Extreme,Not Installed,Disabled,Available
+Tata LPT 1613,Hybrid,105,4.13,City Traffic,Off-road and Dusty,Not Installed,Enabled,Unavailable
+Eicher Skyline Pro 3009,CNG/Diesel,81,5.47,Rural and Semi-Urban,Low Pollution Areas,Installed,Disabled,Available
+Force Traveller 4020,Electric,72,41.48,Rural and Semi-Urban,Off-road and Dusty,Installed,Enabled,Unavailable
+Mercedes-Benz Super High Deck,Hybrid,101,9.99,Urban Delivery,Moderate to Extreme,Not Installed,Disabled,Available
+Tata Venture,CNG/Diesel,100,42.38,Long-Distance Highway,Varied Weather,Installed,Disabled,Available
+Eicher Skyline Pro 3009,CNG/Diesel,66,57.53,Passenger Transport,Moderate to Extreme,Not Installed,Enabled,Available
+Eicher Pro 3019,Hybrid,106,35.29,Passenger Transport,Hot and Humid,Installed,Disabled,Available
+Ashok Leyland Stile,Diesel,113,50.46,Long-Distance Highway,Rain and Heat,Not Installed,Disabled,Unavailable
+Force Traveller Luxury,Electric,101,0.67,City Traffic,Low Pollution Areas,Not Installed,Disabled,Available
+JBM CityLife Electric,Diesel,94,31.19,City Traffic,All Seasons,Installed,Enabled,Available
+Eicher Pro 3019,Petrol,71,50.29,Urban Delivery,Hot and Humid,Installed,Enabled,Unavailable
+Volvo B9R,Diesel,93,24.29,Urban Delivery,All Seasons,Not Installed,Enabled,Available
+Mahindra Imperio,Diesel,97,29.46,Urban Delivery,Moderate Rural,Not Installed,Disabled,Available
+Eicher Pro 2049,Electric,101,7.72,Heavy Construction,Low Pollution Areas,Installed,Disabled,Available
+BharatBenz Staff Bus,Petrol,110,52.2,Urban Delivery,All Weather,Installed,Disabled,Unavailable
+Force Traveller Luxury,Hybrid,96,57.71,Long-Distance Highway,Hot and Humid,Installed,Disabled,Available
+Force Trax Cruiser,Diesel,114,49.42,Rural and Semi-Urban,Low Pollution Areas,Not Installed,Disabled,Available
+Mahindra Jeeto,Hybrid,106,6.75,City Traffic,All Seasons,Installed,Disabled,Available
+SML Isuzu Prestige Bus,Electric,64,42.39,Urban Delivery,Off-road and Dusty,Not Installed,Enabled,Available
+Piaggio Ape Xtra LDX,Hybrid,61,43.93,Heavy Construction,All Seasons,Not Installed,Enabled,Unavailable
+Ashok Leyland U-Truck,Electric,118,1.27,Passenger Transport,All Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland U-Truck,Petrol,109,21.99,Passenger Transport,Rain and Heat,Installed,Disabled,Unavailable
+Force Trax Cruiser,CNG/Diesel,75,8.05,Last-Mile Delivery,All Seasons,Not Installed,Disabled,Unavailable
+Ashok Leyland Stile,CNG/Diesel,110,11.37,Passenger Transport,Rain and Heat,Not Installed,Disabled,Unavailable
+Eicher Skyline Pro 3009,Hybrid,89,41.01,Passenger Transport,Varied Weather,Installed,Enabled,Available
+Scania Metrolink,Petrol,115,34.3,Long-Distance Highway,Rugged Terrain,Not Installed,Enabled,Available
+Maruti Eeco,Petrol,99,58.82,Urban and Highway,Varied Weather,Installed,Enabled,Available
+Tata Magic Iris,Diesel,82,30.28,Rural and Semi-Urban,Rugged Terrain,Installed,Disabled,Available
+Mahindra Bolero Pik-Up,Petrol,109,36.12,Long-Distance Highway,Moderate Rural,Not Installed,Enabled,Unavailable
+Mahindra Jeeto,CNG/Diesel,83,40.24,Urban Delivery,Hot and Humid,Not Installed,Enabled,Unavailable
+BharatBenz 2823C,Hybrid,77,10.08,Long-Distance Highway,Varied Weather,Installed,Disabled,Available
+Tata Ace Gold,Diesel,87,56.8,Long-Distance Highway,Rugged Terrain,Not Installed,Disabled,Unavailable
+Tata Ace Gold,Diesel,102,8.48,City Traffic,Off-road and Dusty,Not Installed,Enabled,Available
+BharatBenz 1217C,Electric,92,9.74,Heavy Construction,Varied Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Partner,Diesel,60,56.77,Urban and Highway,Rugged Terrain,Not Installed,Disabled,Unavailable
+Tata Magic Iris,Hybrid,98,21.9,Rural and Semi-Urban,Moderate to Extreme,Installed,Disabled,Unavailable
+Eicher Pro 2049,Hybrid,72,56.39,Passenger Transport,Low Pollution Areas,Not Installed,Enabled,Available
+Mahindra Imperio,CNG/Diesel,114,39.22,Heavy Logistics,All Seasons,Installed,Enabled,Unavailable
+Mahindra Jeeto,Hybrid,119,57.97,Passenger Transport,Hot and Humid,Not Installed,Disabled,Unavailable
+Mahindra Supro,Diesel,88,11.52,Heavy Logistics,Hot and Humid,Installed,Enabled,Available
+Mahindra Bolero Camper,Petrol,76,22.88,Urban Delivery,Moderate to Extreme,Installed,Disabled,Unavailable
+Tata Ace Gold,Petrol,107,5.77,Rural and Semi-Urban,Low Pollution Areas,Installed,Disabled,Unavailable
+BharatBenz Staff Bus,CNG/Diesel,82,54.41,Urban and Highway,Rain and Heat,Not Installed,Enabled,Unavailable
+Ashok Leyland U-Truck,CNG/Diesel,83,5.39,Rural and Semi-Urban,Hot and Humid,Not Installed,Enabled,Unavailable
+Ashok Leyland Partner,CNG/Diesel,105,57.01,Long-Distance Highway,Moderate to Extreme,Installed,Disabled,Available
+Mahindra Maxximo Plus,Diesel,69,22.67,Last-Mile Delivery,All Seasons,Not Installed,Disabled,Available
+Ashok Leyland Dost,Diesel,74,32.87,Urban Delivery,All Seasons,Installed,Disabled,Unavailable
+Tata Starbus,Petrol,91,14.57,Urban Delivery,Moderate Rural,Not Installed,Enabled,Unavailable
+Tata Ultra T.16,Petrol,94,45.77,Last-Mile Delivery,Low Pollution Areas,Installed,Disabled,Available
+Mahindra Bolero Camper,Petrol,62,52.05,Rural and Semi-Urban,Moderate Rural,Not Installed,Enabled,Available
+Force Traveller 4020,Diesel,70,30.94,Long-Distance Highway,Moderate to Extreme,Not Installed,Enabled,Available
+Eicher Pro 2049,Petrol,106,57.3,Heavy Construction,Off-road and Dusty,Not Installed,Enabled,Available
+BharatBenz 2823C,CNG/Diesel,91,59.39,Urban Delivery,Moderate to Extreme,Not Installed,Enabled,Available
+BharatBenz Staff Bus,Electric,86,43.45,City Traffic,Varied Weather,Not Installed,Enabled,Unavailable
+Ashok Leyland Stile,Diesel,107,27.07,Rural and Semi-Urban,Hot and Humid,Installed,Disabled,Unavailable
+Force Trax Cruiser,Electric,79,37.52,Heavy Construction,Off-road and Dusty,Not Installed,Disabled,Available
+BharatBenz 2823C,Hybrid,91,33.52,Passenger Transport,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Volvo B9R,Hybrid,115,27.82,Passenger Transport,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Tata Signa 5525.S,Hybrid,74,16.8,Rural and Semi-Urban,All Seasons,Installed,Disabled,Unavailable
+Ashok Leyland Partner,Hybrid,95,53.5,Heavy Logistics,Moderate Rural,Not Installed,Enabled,Unavailable
+Force Traveller Luxury,CNG/Diesel,113,17.28,Urban and Highway,All Weather,Installed,Enabled,Unavailable
+Ashok Leyland Stile,Petrol,65,55.32,Long-Distance Highway,Low Pollution Areas,Not Installed,Enabled,Unavailable
+Mahindra Jeeto,Diesel,107,58.85,Rural and Semi-Urban,Rugged Terrain,Installed,Disabled,Available
+BharatBenz 4023T,Electric,78,7.57,Heavy Construction,Low Pollution Areas,Not Installed,Disabled,Available
+Isuzu D-Max,CNG/Diesel,110,57.32,Passenger Transport,Low Pollution Areas,Installed,Disabled,Available
