@@ -1,32 +1,34 @@
 # Fuel Consumption Analysis & Prediction for Commercial Vehicles
 
-## Overview
-This machine learning project predicts fuel consumption for commercial vehicles using vehicle attributes.
+A machine learning application and interactive Streamlit dashboard built to analyze vehicle attributes, compare regression models, and predict fuel consumption for commercial vehicles.
 
-## Features
-- Data preprocessing
-- Exploratory Data Analysis
-- Fuel consumption prediction
-- Model comparison
-- Streamlit interactive dashboard
+## ✨ Features
 
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Streamlit
-- Matplotlib
-- Seaborn
+- **Data Preprocessing & EDA:** Automated cleaning, feature engineering, and visual exploratory data analysis using Matplotlib and Seaborn.
+- **Multi-Model Benchmarking:** Side-by-side training and performance comparison across four regression algorithms.
+- **Real-Time Fuel Prediction:** Interactive parameter inputs to estimate fuel efficiency and consumption for commercial vehicles.
+- **Streamlit Dashboard:** Clean web interface for exploring dataset trends and testing model predictions locally.
 
-## Models Implemented
-- Linear Regression
-- Decision Tree Regressor
-- Random Forest Regressor
-- Gradient Boosting Regressor
+## 🤖 Models Implemented
 
-## Run Locally
+| Model | Role |
+| :--- | :--- |
+| **Linear Regression** | Baseline linear modeling for feature-to-consumption relationships |
+| **Decision Tree Regressor** | Non-linear rule-based splitting across vehicle specifications |
+| **Random Forest Regressor** | Ensemble bagging for reduced variance and improved accuracy |
+| **Gradient Boosting Regressor** | Sequential boosting to minimize prediction residuals |
 
-```bash
-pip install -r requirements.txt
-streamlit run app.py
+## 🛠️ Technologies Used
+
+- **Language:** Python 3
+- **Data Manipulation:** `pandas`, `numpy`
+- **Machine Learning:** `scikit-learn`
+- **Visualization:** `matplotlib`, `seaborn`
+- **Web Framework:** `streamlit`
+
+## 📂 Project Structure
+
+```text
+Fuel-consumption-prediction/
+├── fuelconsumptionapp/   # Application source code, models, and Streamlit app
+└── README.md             # Project documentation
