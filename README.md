@@ -1,42 +1,34 @@
-# Fuel Consumption Prediction App
+# Fuel Consumption Analysis & Prediction for Commercial Vehicles
 
-A Streamlit machine learning dashboard for exploring vehicle datasets, comparing regression models for fuel-powered fleets (ICE & Hybrid), estimating Electric Vehicle electricity usage separately, comparing trip costs & CO₂ emissions, and exporting batch predictions.
+A machine learning application and interactive Streamlit dashboard built to analyze vehicle attributes, compare regression models, and predict fuel consumption for commercial vehicles.
 
-## Project Structure
+## ✨ Features
+
+- **Data Preprocessing & EDA:** Automated cleaning, feature engineering, and visual exploratory data analysis using Matplotlib and Seaborn.
+- **Multi-Model Benchmarking:** Side-by-side training and performance comparison across four regression algorithms.
+- **Real-Time Fuel Prediction:** Interactive parameter inputs to estimate fuel efficiency and consumption for commercial vehicles.
+- **Streamlit Dashboard:** Clean web interface for exploring dataset trends and testing model predictions locally.
+
+## 🤖 Models Implemented
+
+| Model | Role |
+| :--- | :--- |
+| **Linear Regression** | Baseline linear modeling for feature-to-consumption relationships |
+| **Decision Tree Regressor** | Non-linear rule-based splitting across vehicle specifications |
+| **Random Forest Regressor** | Ensemble bagging for reduced variance and improved accuracy |
+| **Gradient Boosting Regressor** | Sequential boosting to minimize prediction residuals |
+
+## 🛠️ Technologies Used
+
+- **Language:** Python 3
+- **Data Manipulation:** `pandas`, `numpy`
+- **Machine Learning:** `scikit-learn`
+- **Visualization:** `matplotlib`, `seaborn`
+- **Web Framework:** `streamlit`
+
+## 📂 Project Structure
 
 ```text
-fuelconsumptionapp/
-├── code/
-│   ├── app.py              # Main Streamlit application & UI routing
-│   ├── ml_engine.py        # Data preparation, ML pipelines, EV energy & trip calculators
-│   ├── design.py           # Theme-adaptive HTML card & component renderers
-│   ├── styles.css          # Custom CSS styling
-│   └── requirements.txt    # Python dependencies
-├── dataset/
-│   ├── aggregated_indian_vehicles.csv
-│   └── updated_indian_commercial_vehicles.csv
-├── tests/
-│   └── test_app.py         # Unit & Streamlit AppTest suite
-└── README.md
-```
-
-## Key Features
-
-* **Automatic Electric Vehicle (EV) Handling:** EVs are excluded from fuel consumption model training and blocked from fuel prediction (showing `0.00 L / N/A` for fuel alongside an electricity-only `kWh/100km` estimate).
-* **Cached ML Pipelines:** `OneHotEncoder` + `StandardScaler` pipelines for `Linear Regression`, `Decision Tree`, `Random Forest`, and `Gradient Boosting`, including 5-fold cross-validation (`CV R²`), model comparison charts, feature importance, residual error plots, and `.joblib` model export.
-* **Exploratory Data Analysis & IoT Insights:** Interactive Altair distributions, engine composition donut chart, correlation heatmap, and IoT/sensor coverage breakdown.
-* **Vehicle Comparison & Trip Cost Calculator:** Side-by-side comparison of trip fuel/kWh usage, trip cost, and tailpipe CO₂ emissions.
-* **Custom CSV Upload & Batch Export:** Upload custom vehicle CSVs and export batch predictions (`N/A (Electric Vehicle)` for EV rows).
-
-## Setup & Usage
-
-```bash
-pip install -r code/requirements.txt
-streamlit run code/app.py
-```
-
-## Running Tests
-
-```bash
-pytest tests/test_app.py
-```
+Fuel-consumption-prediction/
+├── fuelconsumptionapp/   # Application source code, models, and Streamlit app
+└── README.md             # Project documentation
